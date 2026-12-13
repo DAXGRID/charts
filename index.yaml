@@ -3,9 +3,9 @@ entries:
   address-change-indexer:
   - apiVersion: v2
     appVersion: v0.6.26
-    created: "2026-12-13T21:34:21.815396698Z"
+    created: "2026-12-13T21:35:24.085196462Z"
     description: Helm chart for openftth address change indexer
-    digest: 4bbbbe199e14393d749624295b41021e397333b5d3ef3d02fddf8ece739e3818
+    digest: 09e035f976a77bdea05a655f6fba045cd1cda7cfc6ca15eaf3a06bbc8ce4d3a8
     name: address-change-indexer
     type: application
     urls:
@@ -13,7 +13,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v0.6.25
-    created: "2026-12-13T21:34:21.815070649Z"
+    created: "2026-12-13T21:35:24.084659509Z"
     description: Helm chart for openftth address change indexer
     digest: f1d51974fc4bae60b5d5446e70268ac641bf591147217c4bd382470b36c86586
     name: address-change-indexer
@@ -23,7 +23,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v0.6.25
-    created: "2026-12-13T21:34:21.814696697Z"
+    created: "2026-12-13T21:35:24.083924395Z"
     description: Helm chart for openftth address change indexer
     digest: a01eb1ff165c0ac740f23de80a766efec6cf1899a00db80f0c7ad4f1605a800b
     name: address-change-indexer
@@ -33,7 +33,7 @@ entries:
     version: 1.4.7
   - apiVersion: v2
     appVersion: v0.6.24
-    created: "2026-12-13T21:34:21.814347263Z"
+    created: "2026-12-13T21:35:24.080138465Z"
     description: Helm chart for openftth address change indexer
     digest: 67172f38f2fdd1ee70500d9711d0ac636766d23cfe88310e74ccfe4848217275
     name: address-change-indexer
@@ -43,7 +43,7 @@ entries:
     version: 1.4.6
   - apiVersion: v2
     appVersion: v0.6.22
-    created: "2026-12-13T21:34:21.813946377Z"
+    created: "2026-12-13T21:35:24.079770883Z"
     description: Helm chart for openftth address change indexer
     digest: 0bd1ee929645fa25a50e8eaddea9804a0a1294fdf9a1231c1a9d729d4ee57c02
     name: address-change-indexer
@@ -53,7 +53,7 @@ entries:
     version: 1.4.4
   - apiVersion: v2
     appVersion: v0.6.21
-    created: "2026-12-13T21:34:21.813500267Z"
+    created: "2026-12-13T21:35:24.079363442Z"
     description: Helm chart for openftth address change indexer
     digest: 7060dff0761689fd25bd91c523a79f31f97b2d7cb7832f5f7fae191a8406479a
     name: address-change-indexer
@@ -63,7 +63,7 @@ entries:
     version: 1.4.3
   - apiVersion: v2
     appVersion: v0.6.20
-    created: "2026-12-13T21:34:21.81314908Z"
+    created: "2026-12-13T21:35:24.078986166Z"
     description: Helm chart for openftth address change indexer
     digest: b9e1c954c0dc378e0e3d66a3097cd8ed345898dc9515ae1c177117f4e7aba005
     name: address-change-indexer
@@ -73,7 +73,7 @@ entries:
     version: 1.4.2
   - apiVersion: v2
     appVersion: v0.6.19
-    created: "2026-12-13T21:34:21.812811608Z"
+    created: "2026-12-13T21:35:24.078592963Z"
     description: Helm chart for openftth address change indexer
     digest: bdda4bae4418e792b44ea4f93665781203aad9d73fb6e6198690d35b444e83d8
     name: address-change-indexer
@@ -83,7 +83,7 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: v0.6.18
-    created: "2026-12-13T21:34:21.81241948Z"
+    created: "2026-12-13T21:35:24.078172181Z"
     description: Helm chart for openftth address change indexer
     digest: 4427ae402edb30dd443ade18f6330b30c14f9c26d4deae8d3db781e0f685de1d
     name: address-change-indexer
@@ -93,7 +93,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v0.6.18
-    created: "2026-12-13T21:34:21.812039822Z"
+    created: "2026-12-13T21:35:24.077704083Z"
     description: Helm chart for openftth address change indexer
     digest: 53f7484ee9a6065bcd5a5c10046e0502f64a63530c30e2d9e25459ae71260312
     name: address-change-indexer
@@ -103,7 +103,7 @@ entries:
     version: 1.3.35
   - apiVersion: v2
     appVersion: v0.6.18
-    created: "2026-12-13T21:34:21.811581005Z"
+    created: "2026-12-13T21:35:24.077281849Z"
     description: Helm chart for openftth address change indexer
     digest: 19c5f42ae670f1136ffb68f33658b4529aaec7ab484974bc9197e0d307bd03b5
     name: address-change-indexer
@@ -114,9 +114,9 @@ entries:
   address-import-dawa:
   - apiVersion: v2
     appVersion: v2.4.17
-    created: "2026-12-13T21:34:21.818981775Z"
+    created: "2026-12-13T21:35:24.08997184Z"
     description: Helm chart for address import dawa
-    digest: f9f7ab2d7eac819aedfaad5be6f89948348f415ce8af6a5918d1238b4123bc4a
+    digest: b13167e6fde6cfb334f9ee5c8cd7215d73a8aab4e045db2783794d9ef103c2ee
     name: address-import-dawa
     type: application
     urls:
@@ -124,7 +124,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v2.4.17
-    created: "2026-12-13T21:34:21.818612323Z"
+    created: "2026-12-13T21:35:24.089648578Z"
     description: Helm chart for address import dawa
     digest: ca7ccca70282fbe09bc8e3fc962f2587bbc002dc1cccf7d15812f8082cb21b04
     name: address-import-dawa
@@ -134,7 +134,7 @@ entries:
     version: 1.2.38
   - apiVersion: v2
     appVersion: v2.4.16
-    created: "2026-12-13T21:34:21.818279282Z"
+    created: "2026-12-13T21:35:24.089269997Z"
     description: Helm chart for address import dawa
     digest: 0a51549d89f16aa28bd07b2be6b3c88b1b6b8e4100735221836b50ac4c2cf094
     name: address-import-dawa
@@ -144,7 +144,7 @@ entries:
     version: 1.2.37
   - apiVersion: v2
     appVersion: v2.4.14
-    created: "2026-12-13T21:34:21.817930621Z"
+    created: "2026-12-13T21:35:24.088870726Z"
     description: Helm chart for address import dawa
     digest: 70ef1b315ed22ba42e3808bf850e68633db9c2e9bd8c657e8bb5020cd0273d42
     name: address-import-dawa
@@ -154,7 +154,7 @@ entries:
     version: 1.2.35
   - apiVersion: v2
     appVersion: v2.4.13
-    created: "2026-12-13T21:34:21.817539751Z"
+    created: "2026-12-13T21:35:24.088451893Z"
     description: Helm chart for address import dawa
     digest: 611c79831fce8b2c8f67c3675eccfaad541a214bb0901d731703eb77b3be03a8
     name: address-import-dawa
@@ -164,7 +164,7 @@ entries:
     version: 1.2.34
   - apiVersion: v2
     appVersion: v2.4.12
-    created: "2026-12-13T21:34:21.817211823Z"
+    created: "2026-12-13T21:35:24.088063875Z"
     description: Helm chart for address import dawa
     digest: 2c3f293e78a5e84f09630cd606ea634f716cd9f53ebfea17cdbe7d7b9affacce
     name: address-import-dawa
@@ -174,7 +174,7 @@ entries:
     version: 1.2.33
   - apiVersion: v2
     appVersion: v2.4.11
-    created: "2026-12-13T21:34:21.816816225Z"
+    created: "2026-12-13T21:35:24.087667236Z"
     description: Helm chart for address import dawa
     digest: 10e13a983f458f8c46849ea08c8eabbf11bcc7d5c5b03f9e11a271cfb2056cd1
     name: address-import-dawa
@@ -184,7 +184,7 @@ entries:
     version: 1.2.32
   - apiVersion: v2
     appVersion: v2.4.10
-    created: "2026-12-13T21:34:21.816396734Z"
+    created: "2026-12-13T21:35:24.086994318Z"
     description: Helm chart for address import dawa
     digest: 1cea7153694db3e74223de9979bfcf777a0f485c1113a5f6832fab20428eb038
     name: address-import-dawa
@@ -194,7 +194,7 @@ entries:
     version: 1.2.31
   - apiVersion: v2
     appVersion: v2.4.10
-    created: "2026-12-13T21:34:21.816063414Z"
+    created: "2026-12-13T21:35:24.086300385Z"
     description: Helm chart for address import dawa
     digest: c95251493a66a9cf6a9489e823e0d6eb9b12e3401fc3fdca88ed6aedd5a00254
     name: address-import-dawa
@@ -204,7 +204,7 @@ entries:
     version: 1.2.30
   - apiVersion: v2
     appVersion: v2.4.9
-    created: "2026-12-13T21:34:21.815716506Z"
+    created: "2026-12-13T21:35:24.085782197Z"
     description: Helm chart for address import dawa
     digest: 4c236d6f608e0e2752d9a9200bb87625eb2fd8b1e3e160f29a4fa23dc0d9ae87
     name: address-import-dawa
@@ -215,9 +215,9 @@ entries:
   address-postgis-projector:
   - apiVersion: v2
     appVersion: v1.1.22
-    created: "2026-12-13T21:34:21.823673438Z"
+    created: "2026-12-13T21:35:24.093145895Z"
     description: Helm chart for address postgis projector
-    digest: 5623619311130d46a35f430b1ab519577e79d669ed7a97ef7d0c4c106cc611dd
+    digest: 857914260aaac5b72a425c3e407b75c315f04800cde9862a54b17466f7b390ff
     name: address-postgis-projector
     type: application
     urls:
@@ -225,7 +225,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v1.1.21
-    created: "2026-12-13T21:34:21.823051004Z"
+    created: "2026-12-13T21:35:24.092944252Z"
     description: Helm chart for address postgis projector
     digest: 6816029b6db4d574281e35acf83d637abda2dcd4f68ab182c163411abb0fdf94
     name: address-postgis-projector
@@ -235,7 +235,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v1.1.21
-    created: "2026-12-13T21:34:21.822522357Z"
+    created: "2026-12-13T21:35:24.092732016Z"
     description: Helm chart for address postgis projector
     digest: 127d2e4ac9bdada08ffd97215437385aae674b53cbb65120562c950e0aa0eb07
     name: address-postgis-projector
@@ -245,7 +245,7 @@ entries:
     version: 1.1.7
   - apiVersion: v2
     appVersion: v1.1.20
-    created: "2026-12-13T21:34:21.821861789Z"
+    created: "2026-12-13T21:35:24.092477023Z"
     description: Helm chart for address postgis projector
     digest: 30069c32b1653178ad6ca54dfc20723c6c1b1245e52b508b576855079ea5f2d0
     name: address-postgis-projector
@@ -255,7 +255,7 @@ entries:
     version: 1.1.6
   - apiVersion: v2
     appVersion: v1.1.18
-    created: "2026-12-13T21:34:21.821451826Z"
+    created: "2026-12-13T21:35:24.092273327Z"
     description: Helm chart for address postgis projector
     digest: 5f04873fce8bd6c57d3de58713a6dd7b2c07e72a62f489ba4692e2e9a45709e3
     name: address-postgis-projector
@@ -265,7 +265,7 @@ entries:
     version: 1.1.4
   - apiVersion: v2
     appVersion: v1.1.17
-    created: "2026-12-13T21:34:21.821069567Z"
+    created: "2026-12-13T21:35:24.092043829Z"
     description: Helm chart for address postgis projector
     digest: e2b102921a65c5eef0bc940f2c2528e5e46ac3b1e1d8d4efbb32f73a0fb4b30a
     name: address-postgis-projector
@@ -275,7 +275,7 @@ entries:
     version: 1.1.3
   - apiVersion: v2
     appVersion: v1.1.16
-    created: "2026-12-13T21:34:21.820669847Z"
+    created: "2026-12-13T21:35:24.091772449Z"
     description: Helm chart for address postgis projector
     digest: 67bc599512767e745637981777b2bce714a86658e66b853c74a9269840a80a38
     name: address-postgis-projector
@@ -285,7 +285,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: v1.1.15
-    created: "2026-12-13T21:34:21.820315175Z"
+    created: "2026-12-13T21:35:24.091417494Z"
     description: Helm chart for address postgis projector
     digest: 46ffff4985c19928419f10fd260045558ac8152852e1c6ae30291002609a56a5
     name: address-postgis-projector
@@ -295,7 +295,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v1.1.14
-    created: "2026-12-13T21:34:21.819968924Z"
+    created: "2026-12-13T21:35:24.09087648Z"
     description: Helm chart for address postgis projector
     digest: 625d543798763b8e6504bb91e6f5508e2d20ccb477f41ceb15c382de1a16f0df
     name: address-postgis-projector
@@ -305,7 +305,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v1.1.14
-    created: "2026-12-13T21:34:21.819581221Z"
+    created: "2026-12-13T21:35:24.090562257Z"
     description: Helm chart for address postgis projector
     digest: 1a7765caefbf0e3f3629d3b99e2b50e2b04038c31428921897f13e341b1dc3b7
     name: address-postgis-projector
@@ -315,7 +315,7 @@ entries:
     version: 1.0.29
   - apiVersion: v2
     appVersion: v1.1.14
-    created: "2026-12-13T21:34:21.819272923Z"
+    created: "2026-12-13T21:35:24.090259117Z"
     description: Helm chart for address postgis projector
     digest: e0f1af04559da4c662341a5d4413e3b61ba4a0e3e4ba3618697a3fe39bbf3d23
     name: address-postgis-projector
@@ -326,9 +326,9 @@ entries:
   address-search-indexer:
   - apiVersion: v2
     appVersion: v2.0.22
-    created: "2026-12-13T21:34:21.828038313Z"
+    created: "2026-12-13T21:35:24.097788014Z"
     description: Helm chart for address search indexer
-    digest: 2017091b5ef1fb089f056e9d46f22cedcdb0b29801b2820287d6c798f61a7ba9
+    digest: 0a6dc883872d1728ed234170f9ca1b56a53da56b2a41cddf731298eb74e75a0d
     name: address-search-indexer
     type: application
     urls:
@@ -336,7 +336,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v2.0.21
-    created: "2026-12-13T21:34:21.827660822Z"
+    created: "2026-12-13T21:35:24.097167479Z"
     description: Helm chart for address search indexer
     digest: 6f385d176b8f448c463f54092566945dac4c7535a198be1d8e965c6b64c5f0b8
     name: address-search-indexer
@@ -346,7 +346,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v2.0.21
-    created: "2026-12-13T21:34:21.8273069Z"
+    created: "2026-12-13T21:35:24.096943282Z"
     description: Helm chart for address search indexer
     digest: d3aa4509a4c6551c078a59934e6f374c023749f12d963c4f4e0fa6d916efeaad
     name: address-search-indexer
@@ -356,7 +356,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v2.0.20
-    created: "2026-12-13T21:34:21.826960405Z"
+    created: "2026-12-13T21:35:24.096693172Z"
     description: Helm chart for address search indexer
     digest: bda6c8de30b2f5d6c4cce42369ac9ab897e73062b29baf002fe068dcae179337
     name: address-search-indexer
@@ -366,7 +366,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v2.0.20
-    created: "2026-12-13T21:34:21.826583981Z"
+    created: "2026-12-13T21:35:24.096431246Z"
     description: Helm chart for address search indexer
     digest: dd4eb94e56db280f1efbcfa2cc6a80fb2f338037a07dee5ad7c82dc6ac7e03c7
     name: address-search-indexer
@@ -376,7 +376,7 @@ entries:
     version: 1.1.41
   - apiVersion: v2
     appVersion: v2.0.18
-    created: "2026-12-13T21:34:21.826238318Z"
+    created: "2026-12-13T21:35:24.096147179Z"
     description: Helm chart for address search indexer
     digest: f9a319a8e47dfbfd7d09869d329381abc11c8a84b231821c3cf5f2d2b44ec6e3
     name: address-search-indexer
@@ -386,7 +386,7 @@ entries:
     version: 1.1.39
   - apiVersion: v2
     appVersion: v2.0.17
-    created: "2026-12-13T21:34:21.825894345Z"
+    created: "2026-12-13T21:35:24.09586255Z"
     description: Helm chart for address search indexer
     digest: 09683ad3e193b578fdc7320fb44872ac181968ae4d98ff9099a17fa22cde5973
     name: address-search-indexer
@@ -396,7 +396,7 @@ entries:
     version: 1.1.38
   - apiVersion: v2
     appVersion: v2.0.16
-    created: "2026-12-13T21:34:21.825488498Z"
+    created: "2026-12-13T21:35:24.095564462Z"
     description: Helm chart for address search indexer
     digest: 00d4c2c67fecb76447e4e22379fa9c12ce0be301b307f81861164080f96150fe
     name: address-search-indexer
@@ -406,7 +406,7 @@ entries:
     version: 1.1.37
   - apiVersion: v2
     appVersion: v2.0.15
-    created: "2026-12-13T21:34:21.825145798Z"
+    created: "2026-12-13T21:35:24.095171312Z"
     description: Helm chart for address search indexer
     digest: 4a76e7750113d1d7ef98a07b51dca164acda02d76c41c572d6f136a53e1b84ca
     name: address-search-indexer
@@ -416,7 +416,7 @@ entries:
     version: 1.1.36
   - apiVersion: v2
     appVersion: v2.0.14
-    created: "2026-12-13T21:34:21.82480035Z"
+    created: "2026-12-13T21:35:24.094759903Z"
     description: Helm chart for address search indexer
     digest: 3abf0673e4888df6702b4b3152c11ca26ab39b0e16b2d8af67d068e738a22812
     name: address-search-indexer
@@ -426,7 +426,7 @@ entries:
     version: 1.1.35
   - apiVersion: v2
     appVersion: v2.0.14
-    created: "2026-12-13T21:34:21.824417783Z"
+    created: "2026-12-13T21:35:24.093355021Z"
     description: Helm chart for address search indexer
     digest: cc54744fe887ffdfd0fb68880f687e2ccd4bfd0cc3322cb88fb1565c28226285
     name: address-search-indexer
@@ -437,9 +437,9 @@ entries:
   cim-flow-cluster-cleaner:
   - apiVersion: v2
     appVersion: v0.10.6
-    created: "2026-12-13T21:34:21.832986794Z"
+    created: "2026-12-13T21:35:24.104101687Z"
     description: CIM Flow Cluster Cleaner
-    digest: e865d398cd35f292166388d5b2e0a12905a2be02c1f367786c264f023f848703
+    digest: daa509a425268ec7c4be5eedabc4e2d4243734d542d3aa0b6a98a90276703724
     name: cim-flow-cluster-cleaner
     type: application
     urls:
@@ -447,7 +447,7 @@ entries:
     version: 0.4.1
   - apiVersion: v2
     appVersion: v0.10.5
-    created: "2026-12-13T21:34:21.832512037Z"
+    created: "2026-12-13T21:35:24.10228934Z"
     description: CIM Flow Cluster Cleaner
     digest: 909e4f5b191f68fd7e85347e3a4c9728bea899b8fee49e1ab3ef6fe668cab001
     name: cim-flow-cluster-cleaner
@@ -457,7 +457,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: v0.10.5
-    created: "2026-12-13T21:34:21.832008814Z"
+    created: "2026-12-13T21:35:24.101796079Z"
     description: CIM Flow Cluster Cleaner
     digest: 2e36f03f22ecc77884cc992b0a0bfc988062641c54ed3729ba0d6c54af454b49
     name: cim-flow-cluster-cleaner
@@ -467,7 +467,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: v0.10.4
-    created: "2026-12-13T21:34:21.831506488Z"
+    created: "2026-12-13T21:35:24.101302118Z"
     description: CIM Flow Cluster Cleaner
     digest: 1411653761ecbe16ef17a3e746c8dd65699715d8ae0ff644b522baf6cfdd0e3b
     name: cim-flow-cluster-cleaner
@@ -477,7 +477,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: v0.10.4
-    created: "2026-12-13T21:34:21.831060879Z"
+    created: "2026-12-13T21:35:24.100852776Z"
     description: CIM Flow Cluster Cleaner
     digest: 1bb95387eeeced4b043f8ac0f7492e6fa51c658a0157d52716277ff2ccba2725
     name: cim-flow-cluster-cleaner
@@ -487,7 +487,7 @@ entries:
     version: 0.2.39
   - apiVersion: v2
     appVersion: v0.10.2
-    created: "2026-12-13T21:34:21.830624069Z"
+    created: "2026-12-13T21:35:24.100379183Z"
     description: CIM Flow Cluster Cleaner
     digest: aef4b668d85c8fad119469fdcfd3984523105d3e6d1a7bf7232d40f13f60490e
     name: cim-flow-cluster-cleaner
@@ -497,7 +497,7 @@ entries:
     version: 0.2.37
   - apiVersion: v2
     appVersion: v0.10.1
-    created: "2026-12-13T21:34:21.830216518Z"
+    created: "2026-12-13T21:35:24.099930089Z"
     description: CIM Flow Cluster Cleaner
     digest: 85c8ba6aa29be9b35ace0709d8dea6cdf82626681c957ebe9c653572cdcee1d6
     name: cim-flow-cluster-cleaner
@@ -507,7 +507,7 @@ entries:
     version: 0.2.36
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-12-13T21:34:21.829794708Z"
+    created: "2026-12-13T21:35:24.099590835Z"
     description: CIM Flow Cluster Cleaner
     digest: cfe1546141c3ad0b17cd83818a252457fe78c9593215f4c4dcb8d3d555bd9cf6
     name: cim-flow-cluster-cleaner
@@ -517,7 +517,7 @@ entries:
     version: 0.2.35
   - apiVersion: v2
     appVersion: v0.9.4
-    created: "2026-12-13T21:34:21.829350432Z"
+    created: "2026-12-13T21:35:24.099257238Z"
     description: CIM Flow Cluster Cleaner
     digest: 29fe4263f45d9795023915d93855404f556507c6ca47df8245442b1769a00a35
     name: cim-flow-cluster-cleaner
@@ -527,7 +527,7 @@ entries:
     version: 0.2.34
   - apiVersion: v2
     appVersion: v0.9.3
-    created: "2026-12-13T21:34:21.828934389Z"
+    created: "2026-12-13T21:35:24.098711609Z"
     description: CIM Flow Cluster Cleaner
     digest: c95f4811a41b1273f4f28700915bce1717df2a845bbb07d9a973e65e7ad8da3a
     name: cim-flow-cluster-cleaner
@@ -537,7 +537,7 @@ entries:
     version: 0.2.33
   - apiVersion: v2
     appVersion: v0.9.2
-    created: "2026-12-13T21:34:21.828478389Z"
+    created: "2026-12-13T21:35:24.098294507Z"
     description: CIM Flow Cluster Cleaner
     digest: 884968c4ddaf0ae57b9c8c20dbc094e55e179dde79cd91928bddbc48fcb0aaf6
     name: cim-flow-cluster-cleaner
@@ -548,9 +548,9 @@ entries:
   cim-flow-job-overview:
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.837976561Z"
+    created: "2026-12-13T21:35:24.110549535Z"
     description: CIM Flow job overview
-    digest: f791f41f467046c474610f3792238d4eca55ecdb84522914a869ed1a5d6b07ca
+    digest: 6d738c40432fce0cdb5b58db010d09905259d1e6ed128c4a9bfb1950a98171ed
     name: cim-flow-job-overview
     type: application
     urls:
@@ -558,7 +558,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.83751177Z"
+    created: "2026-12-13T21:35:24.110083821Z"
     description: CIM Flow job overview
     digest: 27438c9e2641999a0c04235e104745eb393f11bd8b1c58cf43600950b99edee4
     name: cim-flow-job-overview
@@ -568,7 +568,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.837129534Z"
+    created: "2026-12-13T21:35:24.109579661Z"
     description: CIM Flow job overview
     digest: 7ddde1142a5bbdbc94babc34836fad7667146b15bcc2fdff5aa24a80e982b71e
     name: cim-flow-job-overview
@@ -578,7 +578,7 @@ entries:
     version: 0.5.3
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.836714818Z"
+    created: "2026-12-13T21:35:24.107097814Z"
     description: CIM Flow job overview
     digest: 2b0bbd89b2c66363b28ed0e04ed77169535a202d10e18422412ea36be6d95873
     name: cim-flow-job-overview
@@ -588,7 +588,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.836323432Z"
+    created: "2026-12-13T21:35:24.106680102Z"
     description: CIM Flow job overview
     digest: 278d14bcda5489df4a33c662a5d378f2dc3792e5ea18b1db439129395d9a5a04
     name: cim-flow-job-overview
@@ -598,7 +598,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.835933395Z"
+    created: "2026-12-13T21:35:24.106233128Z"
     description: CIM Flow job overview
     digest: ecb25caab0ddf885519bbd61fd2517e428078436e1dc93042313cd2365c1e01e
     name: cim-flow-job-overview
@@ -608,7 +608,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.835336654Z"
+    created: "2026-12-13T21:35:24.105818363Z"
     description: CIM Flow job overview
     digest: 0085330014f1bb2d816adb3b5a85932040b25bea38f2e62f341769449a077c07
     name: cim-flow-job-overview
@@ -618,7 +618,7 @@ entries:
     version: 0.4.36
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.834647555Z"
+    created: "2026-12-13T21:35:24.105382397Z"
     description: CIM Flow job overview
     digest: e4a14c738e8690d825c90caf6c0bfb573720abcf762a9841d0bc16683ea3fc8b
     name: cim-flow-job-overview
@@ -628,7 +628,7 @@ entries:
     version: 0.4.35
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.833689534Z"
+    created: "2026-12-13T21:35:24.104951746Z"
     description: CIM Flow job overview
     digest: 24a356f0d8ddd57245baa573f250d970dd3adecd6f2c0e717bf18de83beb2f4e
     name: cim-flow-job-overview
@@ -638,7 +638,7 @@ entries:
     version: 0.4.34
   - apiVersion: v2
     appVersion: 0.18.5
-    created: "2026-12-13T21:34:21.833342317Z"
+    created: "2026-12-13T21:35:24.104538592Z"
     description: CIM Flow job overview
     digest: eb3ab9b9e8fb51b3432c1cbb1aef74af5f6d5f9df2bc3511bf8059e483deb1d1
     name: cim-flow-job-overview
@@ -649,9 +649,9 @@ entries:
   cim-flow-qa-overview:
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.842026893Z"
+    created: "2026-12-13T21:35:24.122785767Z"
     description: CIM Flow QA Overview
-    digest: 7123d4fd265c7c91ac35fe30554f36d4fafeec65e94ae95c3cf7d9606395788c
+    digest: 7564da5b3cde8f4db2ae7d6c2d35495910499e97679d431388c8cba4b99f1b82
     name: cim-flow-qa-overview
     type: application
     urls:
@@ -659,7 +659,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.841592225Z"
+    created: "2026-12-13T21:35:24.118962025Z"
     description: CIM Flow QA Overview
     digest: 67c7285adc404ee1da249c3a5eb237b1972f2682582a4bd0a693b8307607a837
     name: cim-flow-qa-overview
@@ -669,7 +669,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.841204069Z"
+    created: "2026-12-13T21:35:24.118223858Z"
     description: CIM Flow QA Overview
     digest: 32ee8cfea4ef8ffd3070579eed27d15faec87b620f135ca36c44c1e9dbd24bdc
     name: cim-flow-qa-overview
@@ -679,7 +679,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.84083323Z"
+    created: "2026-12-13T21:35:24.11742608Z"
     description: CIM Flow QA Overview
     digest: 4c3084ab1ae650c838ba5ccd1643f4f8db947642c4702cd35280f2578fb0c5e4
     name: cim-flow-qa-overview
@@ -689,7 +689,7 @@ entries:
     version: 0.7.30
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.840446804Z"
+    created: "2026-12-13T21:35:24.116873273Z"
     description: CIM Flow QA Overview
     digest: 0ed065978383be4da9a5fdc44bfe7863fa871d39a93be3aa453dc8d6dbdd4cf6
     name: cim-flow-qa-overview
@@ -699,7 +699,7 @@ entries:
     version: 0.7.29
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.840084357Z"
+    created: "2026-12-13T21:35:24.115877562Z"
     description: CIM Flow QA Overview
     digest: c9bbfa6b9d86c06e29dc6810e2c8b9eccabc2f53b6121bfddb14c6fce0ef4ce0
     name: cim-flow-qa-overview
@@ -709,7 +709,7 @@ entries:
     version: 0.7.28
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.839658612Z"
+    created: "2026-12-13T21:35:24.112226795Z"
     description: CIM Flow QA Overview
     digest: 4a086f564ab989b633f8f0bfad8cf811441e96f790f5923fc2a6f93a26dd8c18
     name: cim-flow-qa-overview
@@ -719,7 +719,7 @@ entries:
     version: 0.7.27
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.839296327Z"
+    created: "2026-12-13T21:35:24.111832258Z"
     description: CIM Flow QA Overview
     digest: 0b9df0c07d3ff8e034b1a5f5d3a92ae004a06361f5d935f89b882a0f77cc27ff
     name: cim-flow-qa-overview
@@ -729,7 +729,7 @@ entries:
     version: 0.7.26
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.838885224Z"
+    created: "2026-12-13T21:35:24.111392893Z"
     description: CIM Flow QA Overview
     digest: d9542eb016aa97682b1334ac88c4db8ac3128420535080dee95d2d415b5e3f95
     name: cim-flow-qa-overview
@@ -739,7 +739,7 @@ entries:
     version: 0.7.25
   - apiVersion: v2
     appVersion: 5.56.0
-    created: "2026-12-13T21:34:21.838360678Z"
+    created: "2026-12-13T21:35:24.11097428Z"
     description: CIM Flow QA Overview
     digest: b3d3e3a6d91f544905f910666da39410c6b020d272364ceef85f7aad1ba1b2a7
     name: cim-flow-qa-overview
@@ -750,9 +750,9 @@ entries:
   cluster-disk-reporter:
   - apiVersion: v2
     appVersion: v0.8.22
-    created: "2026-12-13T21:34:21.847096361Z"
+    created: "2026-12-13T21:35:24.136458271Z"
     description: Helm chart for cluster disk reporter
-    digest: 33fa27c7d627544d807a6fd168d0d8e93c4f8ec0db76be8b12e606b63ae622f8
+    digest: 8f7e99d4a253bc433cd25bfcb71db259d89d43f9024e58b187418c0a90830a99
     name: cluster-disk-reporter
     type: application
     urls:
@@ -760,7 +760,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v0.8.21
-    created: "2026-12-13T21:34:21.8465301Z"
+    created: "2026-12-13T21:35:24.135957803Z"
     description: Helm chart for cluster disk reporter
     digest: 8692ec0cff9b8c2cf03f89da5426767e75f7f4b52d37723f22c62539c85465cf
     name: cluster-disk-reporter
@@ -770,7 +770,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v0.8.21
-    created: "2026-12-13T21:34:21.845682387Z"
+    created: "2026-12-13T21:35:24.135456596Z"
     description: Helm chart for cluster disk reporter
     digest: a0ea549bd2114e783344491c86f559c0c60b74c62498e06925c6208845803d8f
     name: cluster-disk-reporter
@@ -780,7 +780,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v0.8.20
-    created: "2026-12-13T21:34:21.845230172Z"
+    created: "2026-12-13T21:35:24.134918439Z"
     description: Helm chart for cluster disk reporter
     digest: ff981a43211b514e6771d673f4e9da3fab354f5f96c1d3c6336ca461332d6aa5
     name: cluster-disk-reporter
@@ -790,7 +790,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v0.8.20
-    created: "2026-12-13T21:34:21.844813254Z"
+    created: "2026-12-13T21:35:24.127454641Z"
     description: Helm chart for cluster disk reporter
     digest: fadd071bb9a100ffff95af5575b4b657014acc503da8dbbfdd6a25158782aeaa
     name: cluster-disk-reporter
@@ -800,7 +800,7 @@ entries:
     version: 1.1.26
   - apiVersion: v2
     appVersion: v0.8.18
-    created: "2026-12-13T21:34:21.844410483Z"
+    created: "2026-12-13T21:35:24.12681134Z"
     description: Helm chart for cluster disk reporter
     digest: b3db977e96ebed3e1dcb5879d7279e146f9a65dee8bd4e317416d4d8c4faf09c
     name: cluster-disk-reporter
@@ -810,7 +810,7 @@ entries:
     version: 1.1.24
   - apiVersion: v2
     appVersion: v0.8.17
-    created: "2026-12-13T21:34:21.844005677Z"
+    created: "2026-12-13T21:35:24.126164639Z"
     description: Helm chart for cluster disk reporter
     digest: df8dbbe8b91ba7092f0979fd8bd18c0f85d3933d6df542557f851bd0a7a50b5b
     name: cluster-disk-reporter
@@ -820,7 +820,7 @@ entries:
     version: 1.1.23
   - apiVersion: v2
     appVersion: v0.8.16
-    created: "2026-12-13T21:34:21.843597689Z"
+    created: "2026-12-13T21:35:24.125423261Z"
     description: Helm chart for cluster disk reporter
     digest: a6d5c0f84660e7353a1fc3d7cb431916ddeee38c09c1f7c091a50c7872e22c44
     name: cluster-disk-reporter
@@ -830,7 +830,7 @@ entries:
     version: 1.1.22
   - apiVersion: v2
     appVersion: v0.8.15
-    created: "2026-12-13T21:34:21.843216853Z"
+    created: "2026-12-13T21:35:24.124821538Z"
     description: Helm chart for cluster disk reporter
     digest: f67dc983f569506736e7d5dd5618a52bb46347ea880110b099df5f81f170d399
     name: cluster-disk-reporter
@@ -840,7 +840,7 @@ entries:
     version: 1.1.21
   - apiVersion: v2
     appVersion: v0.8.14
-    created: "2026-12-13T21:34:21.842817754Z"
+    created: "2026-12-13T21:35:24.124140617Z"
     description: Helm chart for cluster disk reporter
     digest: eb909c0344e47ce79b5d20e82f33c95dfc72e1a4065b570aa47ce4c31418d74f
     name: cluster-disk-reporter
@@ -850,7 +850,7 @@ entries:
     version: 1.1.20
   - apiVersion: v2
     appVersion: v0.8.14
-    created: "2026-12-13T21:34:21.842414251Z"
+    created: "2026-12-13T21:35:24.123472106Z"
     description: Helm chart for cluster disk reporter
     digest: 1417cf00a45a68f74b09d1ab4202a63b6fd537633ab867d8bfa242de30427708
     name: cluster-disk-reporter
@@ -861,9 +861,9 @@ entries:
   cluster-log-collector:
   - apiVersion: v2
     appVersion: v0.20.9
-    created: "2026-12-13T21:34:21.852475127Z"
+    created: "2026-12-13T21:35:24.140904786Z"
     description: Cluster log collector
-    digest: d405db64c6c0730e76efe065743af4a07a947ff2a4b04e9908814d1ba60ed9b0
+    digest: 265df71c4803a3b8076a26311a702b57e19a9342cc553beb17ddf1b031aa92ae
     name: cluster-log-collector
     type: application
     urls:
@@ -871,7 +871,7 @@ entries:
     version: 2.5.1
   - apiVersion: v2
     appVersion: v0.20.8
-    created: "2026-12-13T21:34:21.852015461Z"
+    created: "2026-12-13T21:35:24.140593332Z"
     description: Cluster log collector
     digest: 2b009c076f813091e469b76d9d60ad948906fe07a769fa3e4bfaf0d03c4193ff
     name: cluster-log-collector
@@ -881,7 +881,7 @@ entries:
     version: 2.5.0
   - apiVersion: v2
     appVersion: v0.20.8
-    created: "2026-12-13T21:34:21.851559543Z"
+    created: "2026-12-13T21:35:24.140255861Z"
     description: Cluster log collector
     digest: 106a2a3dc770f4fcb9a847ce0d46c15c2f9f224df5341cb4d9655e729a87b241
     name: cluster-log-collector
@@ -891,7 +891,7 @@ entries:
     version: 2.4.1
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-13T21:34:21.851050931Z"
+    created: "2026-12-13T21:35:24.139961943Z"
     description: Cluster log collector
     digest: d1cae3918789d7f45caab3a7ce6c919d8a58ecb85e0eef1022ed3997a9bd35be
     name: cluster-log-collector
@@ -901,7 +901,7 @@ entries:
     version: 2.4.0
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-13T21:34:21.848676582Z"
+    created: "2026-12-13T21:35:24.138305919Z"
     description: Cluster log collector
     digest: 7eebe6839599ff67f0354c01e947521802b3a88f3b4eeb5c7b5ca87573f88d35
     name: cluster-log-collector
@@ -911,7 +911,7 @@ entries:
     version: 2.3.13
   - apiVersion: v2
     appVersion: v0.20.5
-    created: "2026-12-13T21:34:21.848207912Z"
+    created: "2026-12-13T21:35:24.137748841Z"
     description: Cluster log collector
     digest: 42408ff08a4ecaffb02ecfa5bc987b28c80980e79573fdf22cc9bb14f1a24b5f
     name: cluster-log-collector
@@ -921,7 +921,7 @@ entries:
     version: 2.3.11
   - apiVersion: v2
     appVersion: v0.20.5
-    created: "2026-12-13T21:34:21.847682022Z"
+    created: "2026-12-13T21:35:24.137041822Z"
     description: Cluster log collector
     digest: e2ad34342c210da06439627dfe32dd76c3c07d116f5335e726fcdb9aeaa455b6
     name: cluster-log-collector
@@ -931,7 +931,7 @@ entries:
     version: 2.3.10
   - apiVersion: v2
     appVersion: v0.20.4
-    created: "2026-12-13T21:34:21.850566475Z"
+    created: "2026-12-13T21:35:24.139644304Z"
     description: Cluster log collector
     digest: c096eef728795ec1331ae1f0b18c09e93bc55970ce8e9a71840eb74c5551690a
     name: cluster-log-collector
@@ -941,7 +941,7 @@ entries:
     version: 2.3.9
   - apiVersion: v2
     appVersion: v0.20.3
-    created: "2026-12-13T21:34:21.850165123Z"
+    created: "2026-12-13T21:35:24.139312106Z"
     description: Cluster log collector
     digest: ba64c5a02dfd13bec352196be80a7cd48204d36a38de90771902edf92de3880b
     name: cluster-log-collector
@@ -951,7 +951,7 @@ entries:
     version: 2.3.8
   - apiVersion: v2
     appVersion: v0.20.2
-    created: "2026-12-13T21:34:21.849637938Z"
+    created: "2026-12-13T21:35:24.138984791Z"
     description: Cluster log collector
     digest: 6cca7d71ce69b93c550fe5f455a360f18a03fccafbffbf933fa6a965fe8e3f1b
     name: cluster-log-collector
@@ -961,7 +961,7 @@ entries:
     version: 2.3.7
   - apiVersion: v2
     appVersion: v0.20.1
-    created: "2026-12-13T21:34:21.849165033Z"
+    created: "2026-12-13T21:35:24.138675756Z"
     description: Cluster log collector
     digest: 6cf780fdf75d586c46897466988b836d45133189657adb8deda7503158782a8f
     name: cluster-log-collector
@@ -972,7 +972,7 @@ entries:
   danish-address-seed:
   - apiVersion: v2
     appVersion: 3.0.2
-    created: "2026-12-13T21:34:21.855883707Z"
+    created: "2026-12-13T21:35:24.143795326Z"
     description: A Helm chart for DanishAddressSeed
     digest: 91d87fba2bc65f89bc7896e06bdef505dfea2fe6df832e30d5f221102ad37ab4
     name: danish-address-seed
@@ -982,7 +982,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 3.0.2
-    created: "2026-12-13T21:34:21.854845929Z"
+    created: "2026-12-13T21:35:24.142551282Z"
     description: A Helm chart for DanishAddressSeed
     digest: 5386c213781e8e1c51539bc9eee6f9e012fe63daffacb9183ec13fb85ba582ce
     name: danish-address-seed
@@ -992,7 +992,7 @@ entries:
     version: 1.1.16
   - apiVersion: v2
     appVersion: 3.0.1
-    created: "2026-12-13T21:34:21.854498049Z"
+    created: "2026-12-13T21:35:24.142316788Z"
     description: A Helm chart for DanishAddressSeed
     digest: 47b778785d22dd9b0c40b0613f81d0380fff7eb0639a78842180934894cd5dea
     name: danish-address-seed
@@ -1002,7 +1002,7 @@ entries:
     version: 1.1.15
   - apiVersion: v2
     appVersion: 3.0.0
-    created: "2026-12-13T21:34:21.854202649Z"
+    created: "2026-12-13T21:35:24.142090965Z"
     description: A Helm chart for DanishAddressSeed
     digest: b6658e99a3ff683dc8d684dd74655885525cbf351d7505835f0a10fbf2775bca
     name: danish-address-seed
@@ -1012,7 +1012,7 @@ entries:
     version: 1.1.14
   - apiVersion: v2
     appVersion: 2.2.6
-    created: "2026-12-13T21:34:21.853843994Z"
+    created: "2026-12-13T21:35:24.141853999Z"
     description: A Helm chart for DanishAddressSeed
     digest: 8b11edd460ded558112e3e7ef6f682db888fac06682ebbd2632fbd89df02773c
     name: danish-address-seed
@@ -1022,7 +1022,7 @@ entries:
     version: 1.1.13
   - apiVersion: v2
     appVersion: 2.2.5
-    created: "2026-12-13T21:34:21.853476865Z"
+    created: "2026-12-13T21:35:24.141627761Z"
     description: A Helm chart for DanishAddressSeed
     digest: fc854b5a1723ab25084c318f76c64a30d6fc1d39384cb79f2429fcba788a74f2
     name: danish-address-seed
@@ -1032,7 +1032,7 @@ entries:
     version: 1.1.12
   - apiVersion: v2
     appVersion: 2.2.4
-    created: "2026-12-13T21:34:21.853184505Z"
+    created: "2026-12-13T21:35:24.141369089Z"
     description: A Helm chart for DanishAddressSeed
     digest: 753692748e598ccf0075f1c6a264a2e8de5c0cd48c248b182cdf01bf02abeb1b
     name: danish-address-seed
@@ -1042,7 +1042,7 @@ entries:
     version: 1.1.11
   - apiVersion: v2
     appVersion: 2.2.3
-    created: "2026-12-13T21:34:21.852838182Z"
+    created: "2026-12-13T21:35:24.141142485Z"
     description: A Helm chart for DanishAddressSeed
     digest: 0177f1833d2764e62eae36be6f90465a755c7ee2ecb54c64b4af0229f03cd9ee
     name: danish-address-seed
@@ -1052,7 +1052,7 @@ entries:
     version: 1.1.10
   - apiVersion: v2
     appVersion: 2.2.2
-    created: "2026-12-13T21:34:21.855526706Z"
+    created: "2026-12-13T21:35:24.143385623Z"
     description: A Helm chart for DanishAddressSeed
     digest: 92be450bb0003fba9bb806e6f7ef159b053f1dad6f8bd1028b12f9ebe396b2bd
     name: danish-address-seed
@@ -1062,7 +1062,7 @@ entries:
     version: 1.1.9
   - apiVersion: v2
     appVersion: 2.2.1
-    created: "2026-12-13T21:34:21.855183888Z"
+    created: "2026-12-13T21:35:24.143002795Z"
     description: A Helm chart for DanishAddressSeed
     digest: c6049cd69383216f14a5d7f71d356ece4d85146f55bc97bb3fd02019c290cde6
     name: danish-address-seed
@@ -1072,8 +1072,18 @@ entries:
     version: 1.1.8
   danish-basemap-extra:
   - apiVersion: v2
+    appVersion: v0.8.10
+    created: "2026-12-13T21:35:24.154952889Z"
+    description: Helm chart for danish basemap extra
+    digest: b341277ade74ea9a4797ac7e6781572522f359eef22f040433e3bee5a1615741
+    name: danish-basemap-extra
+    type: application
+    urls:
+    - https://daxgrid.github.io/charts/danish-basemap-extra-1.3.1.tgz
+    version: 1.3.1
+  - apiVersion: v2
     appVersion: v0.8.9
-    created: "2026-12-13T21:34:21.86814088Z"
+    created: "2026-12-13T21:35:24.154277651Z"
     description: Helm chart for danish basemap extra
     digest: 0a08ceb0275d959f421b0e212b8b535329ff77030f465844094c5aa19fefcdd2
     name: danish-basemap-extra
@@ -1083,7 +1093,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v0.8.9
-    created: "2026-12-13T21:34:21.867012756Z"
+    created: "2026-12-13T21:35:24.15355582Z"
     description: Helm chart for danish basemap extra
     digest: 61be3f3bb04a66d7e23be06083db2536d2f462bd29362839bb5d38ef4e544e8a
     name: danish-basemap-extra
@@ -1093,7 +1103,7 @@ entries:
     version: 1.2.2
   - apiVersion: v2
     appVersion: v0.8.9
-    created: "2026-12-13T21:34:21.865887856Z"
+    created: "2026-12-13T21:35:24.152402843Z"
     description: Helm chart for danish basemap extra
     digest: 2214a9842baf9a3b749f315233b5c22cb640bfccb424ab695ff0371b8f0bc5a1
     name: danish-basemap-extra
@@ -1103,7 +1113,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v0.8.8
-    created: "2026-12-13T21:34:21.864726105Z"
+    created: "2026-12-13T21:35:24.151261949Z"
     description: Helm chart for danish basemap extra
     digest: 26af8625e288dc4aad3214fd3d36b774d2935e3809c8270ff412258d7fbed683
     name: danish-basemap-extra
@@ -1113,7 +1123,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v0.8.8
-    created: "2026-12-13T21:34:21.863652503Z"
+    created: "2026-12-13T21:35:24.150615153Z"
     description: Helm chart for danish basemap extra
     digest: b927c84f2286bf3cae550dabeeebda007e433c54d135a434a255b48dff66b796
     name: danish-basemap-extra
@@ -1123,7 +1133,7 @@ entries:
     version: 1.1.27
   - apiVersion: v2
     appVersion: v0.8.7
-    created: "2026-12-13T21:34:21.862476342Z"
+    created: "2026-12-13T21:35:24.149836452Z"
     description: Helm chart for danish basemap extra
     digest: ba321136e23e7a2be31edd5077f6c0cb38722148093d12fe8e4fb3c1ef3eae98
     name: danish-basemap-extra
@@ -1133,7 +1143,7 @@ entries:
     version: 1.1.26
   - apiVersion: v2
     appVersion: v0.8.6
-    created: "2026-12-13T21:34:21.861293934Z"
+    created: "2026-12-13T21:35:24.149082056Z"
     description: Helm chart for danish basemap extra
     digest: 3015cdd4592450407ec6694f198f7fb3aeb815d162cbbf7117c52645b55f48d8
     name: danish-basemap-extra
@@ -1143,7 +1153,7 @@ entries:
     version: 1.1.25
   - apiVersion: v2
     appVersion: v0.8.5
-    created: "2026-12-13T21:34:21.860107309Z"
+    created: "2026-12-13T21:35:24.147357343Z"
     description: Helm chart for danish basemap extra
     digest: 277c482e9108634bf6cefcf8a7c4a596a64bf6660e8edeb61892ca5471e6c303
     name: danish-basemap-extra
@@ -1153,7 +1163,7 @@ entries:
     version: 1.1.24
   - apiVersion: v2
     appVersion: v0.8.4
-    created: "2026-12-13T21:34:21.858748025Z"
+    created: "2026-12-13T21:35:24.145568269Z"
     description: Helm chart for danish basemap extra
     digest: eae50e145a41f927be54b30e2708d8b028bf624080210e020efb53a71730cada
     name: danish-basemap-extra
@@ -1163,7 +1173,7 @@ entries:
     version: 1.1.23
   - apiVersion: v2
     appVersion: v0.8.3
-    created: "2026-12-13T21:34:21.856820539Z"
+    created: "2026-12-13T21:35:24.144825754Z"
     description: Helm chart for danish basemap extra
     digest: 206b162486b19533a0dc727bc07a680bd9c12a31042e6e282a3b01e96aa74490
     name: danish-basemap-extra
@@ -1174,9 +1184,9 @@ entries:
   dax-time-registration:
   - apiVersion: v2
     appVersion: v2.9.3
-    created: "2026-12-13T21:34:21.873797671Z"
+    created: "2026-12-13T21:35:24.158533512Z"
     description: DAX time registration web app
-    digest: 8f9caa5e4cfe78304ff4e84b02b6335feaef17b49a19bf059182eff6f026790f
+    digest: 772790a103ba1cace3cdcd688182d0d3b8cb3846c88fe64f5564b4ff536d083f
     name: dax-time-registration
     type: application
     urls:
@@ -1184,7 +1194,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v2.9.2
-    created: "2026-12-13T21:34:21.873384823Z"
+    created: "2026-12-13T21:35:24.157861248Z"
     description: DAX time registration web app
     digest: fe9b1f8989ddb6f430dd1ff104a1489bfc081acedcfacccf0a626f89393db4ed
     name: dax-time-registration
@@ -1194,7 +1204,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v2.9.2
-    created: "2026-12-13T21:34:21.869255572Z"
+    created: "2026-12-13T21:35:24.155453841Z"
     description: DAX time registration web app
     digest: e5ea4d172d869343e7becdb58ce80105c381c758708279bec29c42ddf5ed2760
     name: dax-time-registration
@@ -1204,7 +1214,7 @@ entries:
     version: 1.0.11
   - apiVersion: v2
     appVersion: v2.9.1
-    created: "2026-12-13T21:34:21.868624838Z"
+    created: "2026-12-13T21:35:24.155212162Z"
     description: DAX time registration web app
     digest: f62af2f6d5da58bf045945f307b0ee3f5fd7dd7b716ba97463a6272060e8ae8a
     name: dax-time-registration
@@ -1214,7 +1224,7 @@ entries:
     version: 1.0.10
   - apiVersion: v2
     appVersion: v2.9.0
-    created: "2026-12-13T21:34:21.873012433Z"
+    created: "2026-12-13T21:35:24.157218761Z"
     description: DAX time registration web app
     digest: 7e8952261f834f7da187f2dab79b321a40a2d235ca51151e452a3e52ca5d28be
     name: dax-time-registration
@@ -1224,7 +1234,7 @@ entries:
     version: 1.0.9
   - apiVersion: v2
     appVersion: v2.9.0
-    created: "2026-12-13T21:34:21.872574357Z"
+    created: "2026-12-13T21:35:24.15696724Z"
     description: DAX time registration web app
     digest: 07262bd0e309f2f2736c2f2859973b5cc29677c85c1ca62d829f781aaca7e429
     name: dax-time-registration
@@ -1234,7 +1244,7 @@ entries:
     version: 1.0.8
   - apiVersion: v2
     appVersion: v2.8.0
-    created: "2026-12-13T21:34:21.87177297Z"
+    created: "2026-12-13T21:35:24.15673945Z"
     description: DAX time registration web app
     digest: 78d60da15d0468f2250ffed401306490bb8cab8c3af706668e8868747423daff
     name: dax-time-registration
@@ -1244,7 +1254,7 @@ entries:
     version: 1.0.7
   - apiVersion: v2
     appVersion: v2.7.0
-    created: "2026-12-13T21:34:21.871172139Z"
+    created: "2026-12-13T21:35:24.156467254Z"
     description: DAX time registration web app
     digest: 085ee17c7bff735bef09db79bfc69c301c120aa6c7962a76ae7389a3038a9e2c
     name: dax-time-registration
@@ -1254,7 +1264,7 @@ entries:
     version: 1.0.6
   - apiVersion: v2
     appVersion: v2.6.0
-    created: "2026-12-13T21:34:21.87038681Z"
+    created: "2026-12-13T21:35:24.156226175Z"
     description: DAX time registration web app
     digest: c983f39908961e0754e17a23509a6beb5d04be36f3153ad482d7c8653324c594
     name: dax-time-registration
@@ -1264,7 +1274,7 @@ entries:
     version: 1.0.5
   - apiVersion: v2
     appVersion: v2.5.0
-    created: "2026-12-13T21:34:21.870032355Z"
+    created: "2026-12-13T21:35:24.155976328Z"
     description: DAX time registration web app
     digest: 5f0f7e19929fb181194a41764c14f98233c2de315905651fc88b721b6de39233
     name: dax-time-registration
@@ -1274,7 +1284,7 @@ entries:
     version: 1.0.4
   - apiVersion: v2
     appVersion: v2.4.0
-    created: "2026-12-13T21:34:21.869628184Z"
+    created: "2026-12-13T21:35:24.155738356Z"
     description: DAX time registration web app
     digest: 4f1ed76cc73e1707d4f74db506cc28062dfda4d9f05a1dbd71765d468817d951
     name: dax-time-registration
@@ -1285,9 +1295,9 @@ entries:
   desktop-bridge:
   - apiVersion: v2
     appVersion: v2.8.19
-    created: "2026-12-13T21:34:21.876904447Z"
+    created: "2026-12-13T21:35:24.161744746Z"
     description: A Helm chart for Desktop bridge
-    digest: 51b5b7a706ee0f48955ca4488f488e0d13abcab0431f026a930501321825683c
+    digest: 02fd3bb7e42f960530c5ebbae942d0496cff3ecebef885a35171d8d385ae420e
     name: desktop-bridge
     type: application
     urls:
@@ -1295,7 +1305,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v2.8.18
-    created: "2026-12-13T21:34:21.876603437Z"
+    created: "2026-12-13T21:35:24.161535159Z"
     description: A Helm chart for Desktop bridge
     digest: c7d62b71ca45601a30ce5364f93841967b064080827be7abac1b78c3a9331e69
     name: desktop-bridge
@@ -1305,7 +1315,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v2.8.18
-    created: "2026-12-13T21:34:21.876316562Z"
+    created: "2026-12-13T21:35:24.161316696Z"
     description: A Helm chart for Desktop bridge
     digest: 012f488ec4671bac1bf3b162f97da72ce47218a37cc581a61663a7c6b37d08b1
     name: desktop-bridge
@@ -1315,7 +1325,7 @@ entries:
     version: 1.0.32
   - apiVersion: v2
     appVersion: v2.8.17
-    created: "2026-12-13T21:34:21.876049369Z"
+    created: "2026-12-13T21:35:24.161136944Z"
     description: A Helm chart for Desktop bridge
     digest: 87510f7079f3251c4339d8873f91364100af6fb47ac05f8803c737a26d291fb5
     name: desktop-bridge
@@ -1325,7 +1335,7 @@ entries:
     version: 1.0.31
   - apiVersion: v2
     appVersion: v2.8.15
-    created: "2026-12-13T21:34:21.875739317Z"
+    created: "2026-12-13T21:35:24.160953159Z"
     description: A Helm chart for Desktop bridge
     digest: 5036375015d89babf593ba20c3a8cce970b768c2dc38b70a5fe9e06190079837
     name: desktop-bridge
@@ -1335,7 +1345,7 @@ entries:
     version: 1.0.29
   - apiVersion: v2
     appVersion: v2.8.14
-    created: "2026-12-13T21:34:21.875462406Z"
+    created: "2026-12-13T21:35:24.160770239Z"
     description: A Helm chart for Desktop bridge
     digest: 793ad7e6d0dadb43db5e61da82b782622775f90482fcdf950ff2132d8ddfe850
     name: desktop-bridge
@@ -1345,7 +1355,7 @@ entries:
     version: 1.0.28
   - apiVersion: v2
     appVersion: v2.8.13
-    created: "2026-12-13T21:34:21.875187443Z"
+    created: "2026-12-13T21:35:24.160559459Z"
     description: A Helm chart for Desktop bridge
     digest: 9d9765688c1b049251a46af7783ccafaee3f56f28a29b1dde7845ecb54561768
     name: desktop-bridge
@@ -1355,7 +1365,7 @@ entries:
     version: 1.0.27
   - apiVersion: v2
     appVersion: v2.8.12
-    created: "2026-12-13T21:34:21.874907923Z"
+    created: "2026-12-13T21:35:24.160127583Z"
     description: A Helm chart for Desktop bridge
     digest: 29dadcac3d2e5392a562e8e1f8e5649e7d2fc35a6bc03aced47c4a4024be0f0d
     name: desktop-bridge
@@ -1365,7 +1375,7 @@ entries:
     version: 1.0.26
   - apiVersion: v2
     appVersion: v2.8.11
-    created: "2026-12-13T21:34:21.874609129Z"
+    created: "2026-12-13T21:35:24.159689521Z"
     description: A Helm chart for Desktop bridge
     digest: 9126c967ad9cef7483ac0ae0cac57e4aae39343802b7d637b788e0486f83b5f3
     name: desktop-bridge
@@ -1375,7 +1385,7 @@ entries:
     version: 1.0.25
   - apiVersion: v2
     appVersion: v2.8.11
-    created: "2026-12-13T21:34:21.874337733Z"
+    created: "2026-12-13T21:35:24.159267762Z"
     description: A Helm chart for Desktop bridge
     digest: 4a652c218301b0190bd8a6cfd845bab6a39c3b5dc8a9ce55c90fc88fb5181880
     name: desktop-bridge
@@ -1385,7 +1395,7 @@ entries:
     version: 1.0.24
   - apiVersion: v2
     appVersion: v2.8.10
-    created: "2026-12-13T21:34:21.874076023Z"
+    created: "2026-12-13T21:35:24.158912128Z"
     description: A Helm chart for Desktop bridge
     digest: ec88df99f0ade0c5eb6253c913458079af834c73b1d9557b5e218fc1d4356e4a
     name: desktop-bridge
@@ -1396,9 +1406,9 @@ entries:
   equipment-search-indexer:
   - apiVersion: v2
     appVersion: v2.1.23
-    created: "2026-12-13T21:34:21.880928874Z"
+    created: "2026-12-13T21:35:24.164552513Z"
     description: A Helm chart for equipment search indexer
-    digest: 3724ef43967baef0f1175857c488e87d0eb5fa0894a3abc61f09177bdafffce9
+    digest: 06cb0db5f8a2317c18a806b4fb53aad05fbbdd85d8688f42f13f6f71630cadaa
     name: equipment-search-indexer
     type: application
     urls:
@@ -1406,7 +1416,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v2.1.22
-    created: "2026-12-13T21:34:21.880540186Z"
+    created: "2026-12-13T21:35:24.164289799Z"
     description: A Helm chart for equipment search indexer
     digest: f5e73aaf0cde60077fd3cb1d0d8d4d28178bb68ae3f57eff0622f0b335554b84
     name: equipment-search-indexer
@@ -1416,7 +1426,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v2.1.22
-    created: "2026-12-13T21:34:21.880170694Z"
+    created: "2026-12-13T21:35:24.164041449Z"
     description: A Helm chart for equipment search indexer
     digest: 12d86abce2834c864fd0f7f1cc57d4ca0ffd0272c7613c97e299cc54d95e5196
     name: equipment-search-indexer
@@ -1426,7 +1436,7 @@ entries:
     version: 1.4.7
   - apiVersion: v2
     appVersion: v2.1.21
-    created: "2026-12-13T21:34:21.879817904Z"
+    created: "2026-12-13T21:35:24.163778854Z"
     description: A Helm chart for equipment search indexer
     digest: 3e80ea22b3bfdbb5ec630e498031ccfe6039a8c1064516a208715a249b6140e4
     name: equipment-search-indexer
@@ -1436,7 +1446,7 @@ entries:
     version: 1.4.6
   - apiVersion: v2
     appVersion: v2.1.19
-    created: "2026-12-13T21:34:21.879443524Z"
+    created: "2026-12-13T21:35:24.163483417Z"
     description: A Helm chart for equipment search indexer
     digest: b61875015f9c668a7d0578a338aa4b6ed07b8cd08afe16ff2f252c61182ab44c
     name: equipment-search-indexer
@@ -1446,7 +1456,7 @@ entries:
     version: 1.4.4
   - apiVersion: v2
     appVersion: v2.1.18
-    created: "2026-12-13T21:34:21.879095435Z"
+    created: "2026-12-13T21:35:24.163237021Z"
     description: A Helm chart for equipment search indexer
     digest: 442b7bb2f2089cdabde456da60d5e6c495291ba9c40136a38915cf5c7862b63c
     name: equipment-search-indexer
@@ -1456,7 +1466,7 @@ entries:
     version: 1.4.3
   - apiVersion: v2
     appVersion: v2.1.17
-    created: "2026-12-13T21:34:21.878672819Z"
+    created: "2026-12-13T21:35:24.163007789Z"
     description: A Helm chart for equipment search indexer
     digest: 67d9b769969e9e07c87febe5a1241d0decc22804ff50b717263360ad29cb82a9
     name: equipment-search-indexer
@@ -1466,7 +1476,7 @@ entries:
     version: 1.4.2
   - apiVersion: v2
     appVersion: v2.1.16
-    created: "2026-12-13T21:34:21.87833001Z"
+    created: "2026-12-13T21:35:24.162745989Z"
     description: A Helm chart for equipment search indexer
     digest: e75548dec674a2b689dbb1c5df1f508c8cf8bc7fb5325484c9924612842abc13
     name: equipment-search-indexer
@@ -1476,7 +1486,7 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: v2.1.15
-    created: "2026-12-13T21:34:21.877982951Z"
+    created: "2026-12-13T21:35:24.162474977Z"
     description: A Helm chart for equipment search indexer
     digest: e08c707d8a024eb70e9588e4b288e7fe9bd683e299d0a84140929b9803ea49fe
     name: equipment-search-indexer
@@ -1486,7 +1496,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v2.1.15
-    created: "2026-12-13T21:34:21.877597139Z"
+    created: "2026-12-13T21:35:24.16222147Z"
     description: A Helm chart for equipment search indexer
     digest: 9b13d49733bd8c64c2f4828d38c321705fd519439567befd55beb7d4343b2010
     name: equipment-search-indexer
@@ -1496,7 +1506,7 @@ entries:
     version: 1.3.32
   - apiVersion: v2
     appVersion: v2.1.15
-    created: "2026-12-13T21:34:21.877246715Z"
+    created: "2026-12-13T21:35:24.161994586Z"
     description: A Helm chart for equipment search indexer
     digest: 57a6d161f7896f2463987418aabbf331af51fd83f0e0202ead776680ceb6f7bc
     name: equipment-search-indexer
@@ -1507,9 +1517,9 @@ entries:
   file-server:
   - apiVersion: v2
     appVersion: v2.4.5
-    created: "2026-12-13T21:34:21.887195942Z"
+    created: "2026-12-13T21:35:24.168160124Z"
     description: Helm chart for the DAX file server
-    digest: 0b623e7c974e985e5b54b8434f437a1b7d574f4ff6990c15a74b7c49f3d4e06e
+    digest: 77741d417f2ac4f3e1a24ac11086222bb123ec27a6f6eb2f9523b0e31948ccae
     name: file-server
     type: application
     urls:
@@ -1517,7 +1527,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v2.4.4
-    created: "2026-12-13T21:34:21.886782356Z"
+    created: "2026-12-13T21:35:24.16728348Z"
     description: Helm chart for the DAX file server
     digest: 1e3d3de839d565572f267974a0764f877f659c895f88b782d1a1eb8147bd78e3
     name: file-server
@@ -1527,7 +1537,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v2.4.4
-    created: "2026-12-13T21:34:21.88633661Z"
+    created: "2026-12-13T21:35:24.166909867Z"
     description: Helm chart for the DAX file server
     digest: a504c568962a19c2549cc31ffbc1fb3497621bc65fea1b96bb3ee81e801453eb
     name: file-server
@@ -1537,7 +1547,7 @@ entries:
     version: 1.1.8
   - apiVersion: v2
     appVersion: v2.4.3
-    created: "2026-12-13T21:34:21.885891908Z"
+    created: "2026-12-13T21:35:24.166650337Z"
     description: Helm chart for the DAX file server
     digest: f08d31e586bf3fe96e0a8199037c4cb0557557588960d6fdac665b64c7707390
     name: file-server
@@ -1547,7 +1557,7 @@ entries:
     version: 1.1.7
   - apiVersion: v2
     appVersion: v2.4.1
-    created: "2026-12-13T21:34:21.885413565Z"
+    created: "2026-12-13T21:35:24.166376677Z"
     description: Helm chart for the DAX file server
     digest: 33ff804b962fe3e6ff7392a77777a11a629755e435f9cce58ad01773642a0b8a
     name: file-server
@@ -1557,7 +1567,7 @@ entries:
     version: 1.1.5
   - apiVersion: v2
     appVersion: v2.4.0
-    created: "2026-12-13T21:34:21.884993492Z"
+    created: "2026-12-13T21:35:24.16612083Z"
     description: Helm chart for the DAX file server
     digest: fb8925b9d1daff8c7a3b4c6e143a93e87a415123c85a8e056768b45bdbdd8ad4
     name: file-server
@@ -1567,7 +1577,7 @@ entries:
     version: 1.1.4
   - apiVersion: v2
     appVersion: v2.3.4
-    created: "2026-12-13T21:34:21.884517035Z"
+    created: "2026-12-13T21:35:24.16586317Z"
     description: Helm chart for the DAX file server
     digest: a436c19e7cd00644932243b19e7c63341a361171b8a3205a8262bc188083f6ad
     name: file-server
@@ -1577,7 +1587,7 @@ entries:
     version: 1.1.3
   - apiVersion: v2
     appVersion: v2.3.3
-    created: "2026-12-13T21:34:21.883328926Z"
+    created: "2026-12-13T21:35:24.165616646Z"
     description: Helm chart for the DAX file server
     digest: 8d2decedd00acc7be6a1cbd9da22b0a65f2a0c76490ca9f1d0146530102a7457
     name: file-server
@@ -1587,7 +1597,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: v2.3.2
-    created: "2026-12-13T21:34:21.882869098Z"
+    created: "2026-12-13T21:35:24.165351571Z"
     description: Helm chart for the DAX file server
     digest: 54ddf70b16fb8029e4a0fcc2e5caef1a07e8d155c7dc1ba7f17084151b9183ee
     name: file-server
@@ -1597,7 +1607,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v2.3.1
-    created: "2026-12-13T21:34:21.882308665Z"
+    created: "2026-12-13T21:35:24.165082256Z"
     description: Helm chart for the DAX file server
     digest: 443cb18ba1b52bf6fa59a62567cbd1b9ffc88a0c64bd1565da5c589231a8f25d
     name: file-server
@@ -1607,7 +1617,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v2.3.1
-    created: "2026-12-13T21:34:21.881307094Z"
+    created: "2026-12-13T21:35:24.16481883Z"
     description: Helm chart for the DAX file server
     digest: b07dd467bdb2c4a4a9ae1142a7f748f0a7ce1a793cf542ec1bd460d7e2fc7ea1
     name: file-server
@@ -1618,7 +1628,7 @@ entries:
   frontend:
   - apiVersion: v2
     appVersion: 5.74.3
-    created: "2026-12-13T21:34:21.887569909Z"
+    created: "2026-12-13T21:35:24.16872435Z"
     description: A Helm chart for openftth-frontend
     digest: a7270623d689db20c378f25aafb7f6b8b6a3873e1383eac3eb4b81246ecd0c7c
     name: frontend
@@ -1629,9 +1639,9 @@ entries:
   gdb-integrator:
   - apiVersion: v2
     appVersion: v9.7.6
-    created: "2026-12-13T21:34:21.89235812Z"
+    created: "2026-12-13T21:35:24.178037994Z"
     description: A Helm chart for gdb-integrator
-    digest: 2e6cca3f0a7d7a33aaa0540ee797ac684a40ac713c05adb5ada34bf954d1514b
+    digest: c914416f738d0725ec7da3eb5f8e8a80a4e3b228e7f3f0d747c29937f3832340
     name: gdb-integrator
     type: application
     urls:
@@ -1639,7 +1649,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v9.7.5
-    created: "2026-12-13T21:34:21.891936888Z"
+    created: "2026-12-13T21:35:24.177614669Z"
     description: A Helm chart for gdb-integrator
     digest: 1dcac7af03436ea841151089053a1abcfac2d100e22ed118e6347a28c638ce4f
     name: gdb-integrator
@@ -1649,7 +1659,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v9.7.5
-    created: "2026-12-13T21:34:21.891486208Z"
+    created: "2026-12-13T21:35:24.177093016Z"
     description: A Helm chart for gdb-integrator
     digest: 84956ee929e8530371900f032d8ff15875f958b415529f3f37c964ecc780c068
     name: gdb-integrator
@@ -1659,7 +1669,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: v9.7.4
-    created: "2026-12-13T21:34:21.891087775Z"
+    created: "2026-12-13T21:35:24.176631234Z"
     description: A Helm chart for gdb-integrator
     digest: 35209b9ba6f307c7217dd0ea51bff279cb7b67952923626eda8aaa25846e3a5c
     name: gdb-integrator
@@ -1669,7 +1679,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v9.7.4
-    created: "2026-12-13T21:34:21.890613694Z"
+    created: "2026-12-13T21:35:24.176140477Z"
     description: A Helm chart for gdb-integrator
     digest: c8805ffbd7173619f9cffdc3061270daa40f90a809eed6e474a5e0b58953dcae
     name: gdb-integrator
@@ -1679,7 +1689,7 @@ entries:
     version: 1.0.39
   - apiVersion: v2
     appVersion: v9.7.2
-    created: "2026-12-13T21:34:21.890189669Z"
+    created: "2026-12-13T21:35:24.175661339Z"
     description: A Helm chart for gdb-integrator
     digest: e72068d616e8e16c7f921d216ac70277632303270a82d91931e2917a03f95eeb
     name: gdb-integrator
@@ -1689,7 +1699,7 @@ entries:
     version: 1.0.37
   - apiVersion: v2
     appVersion: v9.7.1
-    created: "2026-12-13T21:34:21.889773724Z"
+    created: "2026-12-13T21:35:24.175159831Z"
     description: A Helm chart for gdb-integrator
     digest: 86e7ee7e89214927594c9ae6ed27b8be4034b3d5f6b6f7c846e90fcf5cd44433
     name: gdb-integrator
@@ -1699,7 +1709,7 @@ entries:
     version: 1.0.36
   - apiVersion: v2
     appVersion: v9.7.0
-    created: "2026-12-13T21:34:21.889322121Z"
+    created: "2026-12-13T21:35:24.174706325Z"
     description: A Helm chart for gdb-integrator
     digest: f349b5daa0d891ea806f8fd2081b3d606edea3c17f42a8dab2e2b2cf738c4f59
     name: gdb-integrator
@@ -1709,7 +1719,7 @@ entries:
     version: 1.0.35
   - apiVersion: v2
     appVersion: v9.6.0
-    created: "2026-12-13T21:34:21.888905082Z"
+    created: "2026-12-13T21:35:24.170468336Z"
     description: A Helm chart for gdb-integrator
     digest: 739000faa602ba5a5b1244f376f7c33c86fe5a7cf1842d0b908d50fdad425de6
     name: gdb-integrator
@@ -1719,7 +1729,7 @@ entries:
     version: 1.0.34
   - apiVersion: v2
     appVersion: v9.5.0
-    created: "2026-12-13T21:34:21.888469311Z"
+    created: "2026-12-13T21:35:24.169874841Z"
     description: A Helm chart for gdb-integrator
     digest: a69c500658bbfe39446684a79ee9407685af583546ebefa5030d05881b5a65ef
     name: gdb-integrator
@@ -1729,7 +1739,7 @@ entries:
     version: 1.0.33
   - apiVersion: v2
     appVersion: v9.4.0
-    created: "2026-12-13T21:34:21.888078301Z"
+    created: "2026-12-13T21:35:24.169277339Z"
     description: A Helm chart for gdb-integrator
     digest: 1e41ca4c90cf566a1dfdd1f48dd5d96d2d78fa96acdc90569faa4fbe3cecc6fe
     name: gdb-integrator
@@ -1740,9 +1750,9 @@ entries:
   go-http-file-server:
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.898229722Z"
+    created: "2026-12-13T21:35:24.186849687Z"
     description: A helm chart for go-http-file-server
-    digest: be18968be9cf39844bc8ee26f88360d783f07bcaa6550a7a85c70529005e6fde
+    digest: 00ea41b3f7215416cf8b5b105c91c81e297ae5022a83a55b066103cd33174f66
     name: go-http-file-server
     type: application
     urls:
@@ -1750,7 +1760,7 @@ entries:
     version: 5.4.1
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.897731216Z"
+    created: "2026-12-13T21:35:24.186282274Z"
     description: A helm chart for go-http-file-server
     digest: 9f410d0b88065f2097fd559f06a98985983ecb871a5770acded8460738f22afa
     name: go-http-file-server
@@ -1760,7 +1770,7 @@ entries:
     version: 5.4.0
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.893359902Z"
+    created: "2026-12-13T21:35:24.178990507Z"
     description: A helm chart for go-http-file-server
     digest: d6a864d9478ea1e34c986cd219b7bef74fb66f85f6bc907e1b41d361a77897c0
     name: go-http-file-server
@@ -1770,7 +1780,7 @@ entries:
     version: 5.3.11
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.892872003Z"
+    created: "2026-12-13T21:35:24.178455049Z"
     description: A helm chart for go-http-file-server
     digest: 0520b78586dff33c77e559f40b3084b0a146cd3772a3fa177d3a144e45fdd144
     name: go-http-file-server
@@ -1780,7 +1790,7 @@ entries:
     version: 5.3.10
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.897301377Z"
+    created: "2026-12-13T21:35:24.185743714Z"
     description: A helm chart for go-http-file-server
     digest: 4fa6ce9087d968110978b9573ee6fece5f2ca375efcd7c04654b6599fe0e56f8
     name: go-http-file-server
@@ -1790,7 +1800,7 @@ entries:
     version: 5.3.9
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.896838864Z"
+    created: "2026-12-13T21:35:24.185176054Z"
     description: A helm chart for go-http-file-server
     digest: 8fe762e6aae30604cb0a6e7577ba33b500567aacf5d3f3dc8f23ad0241f0b7fa
     name: go-http-file-server
@@ -1800,7 +1810,7 @@ entries:
     version: 5.3.7
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.896377684Z"
+    created: "2026-12-13T21:35:24.181475718Z"
     description: A helm chart for go-http-file-server
     digest: c7735b3cacc3bd9d72a73f670846009260a86fabab789a616c200fe66a0d5e47
     name: go-http-file-server
@@ -1810,7 +1820,7 @@ entries:
     version: 5.3.6
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.895051163Z"
+    created: "2026-12-13T21:35:24.181011079Z"
     description: A helm chart for go-http-file-server
     digest: 45e0f31136cfdc047ce866aad5afd562d47b81e06157c1e41d3b9d41856ed03c
     name: go-http-file-server
@@ -1820,7 +1830,7 @@ entries:
     version: 5.3.5
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.894487481Z"
+    created: "2026-12-13T21:35:24.180540482Z"
     description: A helm chart for go-http-file-server
     digest: 052347b43536ac749ee31a5c8ad94a80ad63882b74dd1e180d22578fd11d5bc4
     name: go-http-file-server
@@ -1830,7 +1840,7 @@ entries:
     version: 5.3.4
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.894177604Z"
+    created: "2026-12-13T21:35:24.18003752Z"
     description: A helm chart for go-http-file-server
     digest: 08df00ce30609888246d1416ee13c3c95c1c4d730f1148c5c0f4d239ee9fa015
     name: go-http-file-server
@@ -1840,7 +1850,7 @@ entries:
     version: 5.3.3
   - apiVersion: v2
     appVersion: v1.22.2
-    created: "2026-12-13T21:34:21.893858553Z"
+    created: "2026-12-13T21:35:24.179469039Z"
     description: A helm chart for go-http-file-server
     digest: 78abf8c8e41c91c32a0cb6c276d5b06a55b54b8f78e49f84d5d3fbbbc9cc16c4
     name: go-http-file-server
@@ -1851,9 +1861,9 @@ entries:
   job-topology-api:
   - apiVersion: v2
     appVersion: v1.2.1
-    created: "2026-12-13T21:34:21.90214128Z"
+    created: "2026-12-13T21:35:24.192190675Z"
     description: Helm chart for the job topology api
-    digest: c084428b4641c052eb68851234be53909471b03c424cd2e0c52fd3a88efa08aa
+    digest: b8696ef16c7079cd2b213e8626b4da35aa6e0fa273016796581e3e9067d34025
     name: job-topology-api
     type: application
     urls:
@@ -1861,7 +1871,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-12-13T21:34:21.901910634Z"
+    created: "2026-12-13T21:35:24.191886054Z"
     description: Helm chart for the job topology api
     digest: 67e87baab28e29ba1c98838e7ca6f22f971de8a54bd01f4bf7bd413da979e0ab
     name: job-topology-api
@@ -1871,7 +1881,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v1.2.0
-    created: "2026-12-13T21:34:21.901639642Z"
+    created: "2026-12-13T21:35:24.191205104Z"
     description: Helm chart for the job topology api
     digest: 0f2cbe66c32d876287801000c94a40f922fc7d129b9ae643e8bf12d41bb928fa
     name: job-topology-api
@@ -1881,7 +1891,7 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: v1.1.1
-    created: "2026-12-13T21:34:21.901418388Z"
+    created: "2026-12-13T21:35:24.190561668Z"
     description: Helm chart for the job topology api
     digest: 164f748cad4e0aae6345c49e97dcfaca4e18b678e6a68272eebd8e7c161f55a6
     name: job-topology-api
@@ -1891,7 +1901,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v1.1.1
-    created: "2026-12-13T21:34:21.901129871Z"
+    created: "2026-12-13T21:35:24.190060966Z"
     description: Helm chart for the job topology api
     digest: 832f1c392a8bb98f6cb3e7277d603ae7921fc73304639bb82ff68de106fae261
     name: job-topology-api
@@ -1901,7 +1911,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: v1.1.0
-    created: "2026-12-13T21:34:21.900900832Z"
+    created: "2026-12-13T21:35:24.189100949Z"
     description: Helm chart for the job topology api
     digest: cff8f5cb580e02532cbc15da89cc86ea42df6f3de4e443882a6b364771823e46
     name: job-topology-api
@@ -1911,7 +1921,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T21:34:21.900623956Z"
+    created: "2026-12-13T21:35:24.188742127Z"
     description: Helm chart for the job topology api
     digest: b509a20d9b7fc3432dfac3f20689a4f4b7a4385309b63186b3796db3fe0075bd
     name: job-topology-api
@@ -1921,7 +1931,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T21:34:21.900403686Z"
+    created: "2026-12-13T21:35:24.188349052Z"
     description: Helm chart for the job topology api
     digest: a84407ebefb720383324ac3f31090e63277264ebfddc3ff1cd42cfb83e97e262
     name: job-topology-api
@@ -1931,7 +1941,7 @@ entries:
     version: 1.2.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T21:34:21.900075955Z"
+    created: "2026-12-13T21:35:24.187982358Z"
     description: Helm chart for the job topology api
     digest: 516b7c57bc2dc3d1f5ea6cd9d8218be199c3c79cb249ca323d8d6f59fdfa1cf8
     name: job-topology-api
@@ -1941,7 +1951,7 @@ entries:
     version: 1.2.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-13T21:34:21.899042743Z"
+    created: "2026-12-13T21:35:24.187608389Z"
     description: Helm chart for the job topology api
     digest: e3e4640bca89aa2a220fd5c6b3a7843dde8794c738a0bd46377e6e3abfde2fe8
     name: job-topology-api
@@ -1951,7 +1961,7 @@ entries:
     version: 1.2.7
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-13T21:34:21.898518294Z"
+    created: "2026-12-13T21:35:24.187218275Z"
     description: Helm chart for the job topology api
     digest: 8becedb6a473e1645f7eba1d42e4948b95676e72d40a4113aa844933f0141d2b
     name: job-topology-api
@@ -1962,9 +1972,9 @@ entries:
   keycloak:
   - apiVersion: v2
     appVersion: 26.8.2-4
-    created: "2026-12-13T21:34:21.904858347Z"
+    created: "2026-12-13T21:35:24.194985273Z"
     description: Helm chart for Keycloak
-    digest: 3147619da525cdb602550d8dce95e9df45d2d8f99357280f397ab22f6c1a0af6
+    digest: 604491bf27e211e84f2bbcabfd6fd4844542c0ed42483518ed2ee13aa5521025
     name: keycloak
     type: application
     urls:
@@ -1972,7 +1982,7 @@ entries:
     version: 1.9.0
   - apiVersion: v2
     appVersion: 26.8.2-4
-    created: "2026-12-13T21:34:21.904559815Z"
+    created: "2026-12-13T21:35:24.194699115Z"
     description: Helm chart for Keycloak
     digest: 38c796a3789b82ff875e01482860fad13bae12693cf468dbef0315cdbdb9ca2b
     name: keycloak
@@ -1982,7 +1992,7 @@ entries:
     version: 1.8.3
   - apiVersion: v2
     appVersion: 26.8.2-4
-    created: "2026-12-13T21:34:21.904305197Z"
+    created: "2026-12-13T21:35:24.194390064Z"
     description: Helm chart for Keycloak
     digest: 1648e3540d386a039634fa1779e78808d311584a4fcf0d95ddad21d1195b5842
     name: keycloak
@@ -1992,7 +2002,7 @@ entries:
     version: 1.8.2
   - apiVersion: v2
     appVersion: 26.8.2-4
-    created: "2026-12-13T21:34:21.904038918Z"
+    created: "2026-12-13T21:35:24.194125196Z"
     description: Helm chart for Keycloak
     digest: a9114a97014b280a78b354b062c491da7d22737cdc8a405d488b146b179cbc74
     name: keycloak
@@ -2002,7 +2012,7 @@ entries:
     version: 1.8.1
   - apiVersion: v2
     appVersion: 26.8.2-4
-    created: "2026-12-13T21:34:21.903715422Z"
+    created: "2026-12-13T21:35:24.193854703Z"
     description: Helm chart for Keycloak
     digest: a57e206a13260f97106c9a742be6975a56601d7d7ce7277284ac37dea167d50a
     name: keycloak
@@ -2012,7 +2022,7 @@ entries:
     version: 1.8.0
   - apiVersion: v2
     appVersion: 26.8.2-4
-    created: "2026-12-13T21:34:21.903458076Z"
+    created: "2026-12-13T21:35:24.19356477Z"
     description: Helm chart for Keycloak
     digest: 0ef4cdb911ecc58882947f83060eff98edca0e301fa199650213671628349e8c
     name: keycloak
@@ -2022,7 +2032,7 @@ entries:
     version: 1.7.2
   - apiVersion: v2
     appVersion: 26.8.2-3
-    created: "2026-12-13T21:34:21.903210498Z"
+    created: "2026-12-13T21:35:24.193281354Z"
     description: Helm chart for Keycloak
     digest: 2d4bd3e599d6fd26b051666eb3d8c0119c6d7f429d80f1c7e637aefec8d23de3
     name: keycloak
@@ -2032,7 +2042,7 @@ entries:
     version: 1.7.1
   - apiVersion: v2
     appVersion: 26.8.2-2
-    created: "2026-12-13T21:34:21.902952778Z"
+    created: "2026-12-13T21:35:24.193026592Z"
     description: Helm chart for Keycloak
     digest: f5d29e9578004d0c1a7949ab4648c23d45f1e48ba8bac68a3b98bb57c3f92d67
     name: keycloak
@@ -2042,7 +2052,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: 26.8.2-2
-    created: "2026-12-13T21:34:21.902659052Z"
+    created: "2026-12-13T21:35:24.192769149Z"
     description: Helm chart for Keycloak
     digest: 787c31c149c87a598ef42f2121b1b31421f4f591afd805bf9a108a25dad61144
     name: keycloak
@@ -2052,7 +2062,7 @@ entries:
     version: 1.6.6
   - apiVersion: v2
     appVersion: 26.8.2-2
-    created: "2026-12-13T21:34:21.902400963Z"
+    created: "2026-12-13T21:35:24.192451061Z"
     description: Helm chart for Keycloak
     digest: d7256e6e8f8c4a139a429c35814de47222623c6c8140c8d5eb537d6119683e66
     name: keycloak
@@ -2063,9 +2073,9 @@ entries:
   mbtileserver:
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.91021808Z"
+    created: "2026-12-13T21:35:24.198473327Z"
     description: A Helm chart for mbtileserver
-    digest: 99589ae1115b019b4bd59b9edb2f6a246fd4661939e25dc5affa605183b309cf
+    digest: d56d02e57c75ccbe493e41cd7175fac6b02605b398b7e9d9f586d9881ee493a0
     name: mbtileserver
     type: application
     urls:
@@ -2073,7 +2083,7 @@ entries:
     version: 7.2.0
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.906716503Z"
+    created: "2026-12-13T21:35:24.19678739Z"
     description: A Helm chart for mbtileserver
     digest: c72c01a3ac8625c9227b4f2aafe32a94ab8bdbc5543f9e6ddc7802585c355f13
     name: mbtileserver
@@ -2083,7 +2093,7 @@ entries:
     version: 7.1.14
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.906364773Z"
+    created: "2026-12-13T21:35:24.196420603Z"
     description: A Helm chart for mbtileserver
     digest: 4be313eb8d16a421f76ee324f900b4ea0b053234e7d2aae0f0c4aeb157060532
     name: mbtileserver
@@ -2093,7 +2103,7 @@ entries:
     version: 7.1.13
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.906034857Z"
+    created: "2026-12-13T21:35:24.196063918Z"
     description: A Helm chart for mbtileserver
     digest: 7c050e5ddf32b7521ffc04ed4d78c4ad7f79051066e72be7a46e81405743aeb2
     name: mbtileserver
@@ -2103,7 +2113,7 @@ entries:
     version: 7.1.12
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.905642996Z"
+    created: "2026-12-13T21:35:24.195722393Z"
     description: A Helm chart for mbtileserver
     digest: 4ff632d8aaab1379250efb9c3d8740f2e66420ef23b9aead73542c9ebe05bee2
     name: mbtileserver
@@ -2113,7 +2123,7 @@ entries:
     version: 7.1.11
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.905246597Z"
+    created: "2026-12-13T21:35:24.195339418Z"
     description: A Helm chart for mbtileserver
     digest: 581f16562ca127230e4b7f7d05f421635aeba9a1ac8903750d38101c2e022a7c
     name: mbtileserver
@@ -2123,7 +2133,7 @@ entries:
     version: 7.1.10
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.909366559Z"
+    created: "2026-12-13T21:35:24.198139808Z"
     description: A Helm chart for mbtileserver
     digest: 83c37e4873491dcf537e5dca29fa49cdd21bbd61604849a4d07ee2ceefcdba78
     name: mbtileserver
@@ -2133,7 +2143,7 @@ entries:
     version: 7.1.9
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.90838339Z"
+    created: "2026-12-13T21:35:24.197813765Z"
     description: A Helm chart for mbtileserver
     digest: cb508a6276ad926eedb5dd11fa936c198449722f3aff420b32d94746e2c6ac8d
     name: mbtileserver
@@ -2143,7 +2153,7 @@ entries:
     version: 7.1.8
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.907957832Z"
+    created: "2026-12-13T21:35:24.197452422Z"
     description: A Helm chart for mbtileserver
     digest: 03cfb9bcaf11cbec44e364d925efac7526e2dbcb4a8e23492d01ee8fde69cf99
     name: mbtileserver
@@ -2153,7 +2163,7 @@ entries:
     version: 7.1.6
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-12-13T21:34:21.907543734Z"
+    created: "2026-12-13T21:35:24.197122923Z"
     description: A Helm chart for mbtileserver
     digest: bf5c1ed1b747b8e7ba0601f843f0b6147891622ed6c26b978bf97c6c4fb3c9d7
     name: mbtileserver
@@ -2164,9 +2174,9 @@ entries:
   new-file-job-operator:
   - apiVersion: v2
     appVersion: v0.16.6
-    created: "2026-12-13T21:34:21.913996904Z"
+    created: "2026-12-13T21:35:24.212555001Z"
     description: Helm chart for the new file job operator
-    digest: 536116fc6f7d8e2f5c3337e9631a9dcee21e18bfac23c17ab80dd3552d0c8e9b
+    digest: 4a28360fcbb7c39cc3ee9a85a802a3496fad55b7b0880372370b7c9c5e2d1f67
     name: new-file-job-operator
     type: application
     urls:
@@ -2174,7 +2184,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: v0.16.5
-    created: "2026-12-13T21:34:21.913607568Z"
+    created: "2026-12-13T21:35:24.211880849Z"
     description: Helm chart for the new file job operator
     digest: 749a0ac69d276cbf87a526244d5f94addbdf40e5b889803a55cbe93e5e19276c
     name: new-file-job-operator
@@ -2184,7 +2194,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: v0.16.5
-    created: "2026-12-13T21:34:21.913300871Z"
+    created: "2026-12-13T21:35:24.209184649Z"
     description: Helm chart for the new file job operator
     digest: edab87bdca07be8183bc18f119fbc24193e20780981c6043b1a03c0bee45234a
     name: new-file-job-operator
@@ -2194,7 +2204,7 @@ entries:
     version: 0.7.1
   - apiVersion: v2
     appVersion: v0.16.4
-    created: "2026-12-13T21:34:21.912995617Z"
+    created: "2026-12-13T21:35:24.208634604Z"
     description: Helm chart for the new file job operator
     digest: c306ec170a33c1c62ff7b56083101976140e7d7bb49b97504247034033a94d77
     name: new-file-job-operator
@@ -2204,7 +2214,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: v0.16.4
-    created: "2026-12-13T21:34:21.912611835Z"
+    created: "2026-12-13T21:35:24.208070727Z"
     description: Helm chart for the new file job operator
     digest: e7aeed396531b525a48652ed62b79d5433cac1d0986e3d7864e9e6e8133ab577
     name: new-file-job-operator
@@ -2214,7 +2224,7 @@ entries:
     version: 0.6.29
   - apiVersion: v2
     appVersion: v0.16.2
-    created: "2026-12-13T21:34:21.912314305Z"
+    created: "2026-12-13T21:35:24.20741418Z"
     description: Helm chart for the new file job operator
     digest: 4fce4411bd1a0ae0ee276b3aea5a67cc9d9607df7f99e845b5c0121c52bf1a5b
     name: new-file-job-operator
@@ -2224,7 +2234,7 @@ entries:
     version: 0.6.27
   - apiVersion: v2
     appVersion: v0.16.1
-    created: "2026-12-13T21:34:21.912017631Z"
+    created: "2026-12-13T21:35:24.206481841Z"
     description: Helm chart for the new file job operator
     digest: 5afa053ffef7fca17d00cc826b532efe5860d9f08fce4bcf0c3248b5a0981358
     name: new-file-job-operator
@@ -2234,7 +2244,7 @@ entries:
     version: 0.6.26
   - apiVersion: v2
     appVersion: v0.16.0
-    created: "2026-12-13T21:34:21.911689901Z"
+    created: "2026-12-13T21:35:24.20146127Z"
     description: Helm chart for the new file job operator
     digest: b78f2a4dff574c678f99c3734120ef6ee5e86a0daa180c3893412577a9a6ad3a
     name: new-file-job-operator
@@ -2244,7 +2254,7 @@ entries:
     version: 0.6.25
   - apiVersion: v2
     appVersion: v0.15.15
-    created: "2026-12-13T21:34:21.911366323Z"
+    created: "2026-12-13T21:35:24.200351021Z"
     description: Helm chart for the new file job operator
     digest: 279bceddda1c338089bf3a275e3b042cf126901c986f518e09aba6a9f39d9d13
     name: new-file-job-operator
@@ -2254,7 +2264,7 @@ entries:
     version: 0.6.24
   - apiVersion: v2
     appVersion: v0.15.14
-    created: "2026-12-13T21:34:21.911039305Z"
+    created: "2026-12-13T21:35:24.199606352Z"
     description: Helm chart for the new file job operator
     digest: 4c4bd6a3c450e31bab63eed8d0d0935231eaa9a0189b8d7e145f2a025f9d0c32
     name: new-file-job-operator
@@ -2264,7 +2274,7 @@ entries:
     version: 0.6.23
   - apiVersion: v2
     appVersion: v0.15.13
-    created: "2026-12-13T21:34:21.910648322Z"
+    created: "2026-12-13T21:35:24.199066832Z"
     description: Helm chart for the new file job operator
     digest: f081b9473e5937efd4f1c73f94c28125ddc721b9c92a355a52e5b2566d80c2c3
     name: new-file-job-operator
@@ -2275,9 +2285,9 @@ entries:
   notification-file-change-trigger:
   - apiVersion: v2
     appVersion: v0.18.4
-    created: "2026-12-13T21:34:21.917207113Z"
+    created: "2026-12-13T21:35:24.223580524Z"
     description: Helm chart for notification file change trigger
-    digest: f9aa43f4d5b42b481be92ae0951268b1876875a502509b358751970e5a30fcbd
+    digest: 6c07f6d07dc74bddd3a869cf8c429e9b93d822d976471d6c83dfbc2f0b0863f6
     name: notification-file-change-trigger
     type: application
     urls:
@@ -2285,7 +2295,7 @@ entries:
     version: 2.3.2
   - apiVersion: v2
     appVersion: v0.18.3
-    created: "2026-12-13T21:34:21.916962773Z"
+    created: "2026-12-13T21:35:24.223032048Z"
     description: Helm chart for notification file change trigger
     digest: 9be8bc1fa51180b9bbccecdcc5f54ec269e7c2c8f72782db4af3c012f57b6d39
     name: notification-file-change-trigger
@@ -2295,7 +2305,7 @@ entries:
     version: 2.3.1
   - apiVersion: v2
     appVersion: v0.18.2
-    created: "2026-12-13T21:34:21.916682321Z"
+    created: "2026-12-13T21:35:24.219369186Z"
     description: Helm chart for notification file change trigger
     digest: 656b7b35b5d172af4e687a3c3f147772fac0d3892bd8ee6fd30749b761de160c
     name: notification-file-change-trigger
@@ -2305,7 +2315,7 @@ entries:
     version: 2.3.0
   - apiVersion: v2
     appVersion: v0.18.2
-    created: "2026-12-13T21:34:21.916398419Z"
+    created: "2026-12-13T21:35:24.218898881Z"
     description: Helm chart for notification file change trigger
     digest: d60fbe30c44911dadca95a65c09fc34520d1804e2c9ecafeac652be6e6ada6a8
     name: notification-file-change-trigger
@@ -2315,7 +2325,7 @@ entries:
     version: 2.2.1
   - apiVersion: v2
     appVersion: v0.18.1
-    created: "2026-12-13T21:34:21.916157728Z"
+    created: "2026-12-13T21:35:24.218433625Z"
     description: Helm chart for notification file change trigger
     digest: 3af03c1b01f944161ca18a147bcaa79732f68c10b1103730140937e1aaf0ee27
     name: notification-file-change-trigger
@@ -2325,7 +2335,7 @@ entries:
     version: 2.2.0
   - apiVersion: v2
     appVersion: v0.18.1
-    created: "2026-12-13T21:34:21.915905554Z"
+    created: "2026-12-13T21:35:24.217979444Z"
     description: Helm chart for notification file change trigger
     digest: 7e41d12fbf932b998b34f0b46d1e889dfba212c6750f6086365dddd96d3b5741
     name: notification-file-change-trigger
@@ -2335,7 +2345,7 @@ entries:
     version: 2.1.0
   - apiVersion: v2
     appVersion: v0.18.1
-    created: "2026-12-13T21:34:21.91562537Z"
+    created: "2026-12-13T21:35:24.217529669Z"
     description: Helm chart for notification file change trigger
     digest: 43b31002a8296d0006eee02c56c948a85323f56a67966769de7ae37f256555a6
     name: notification-file-change-trigger
@@ -2345,7 +2355,7 @@ entries:
     version: 2.0.31
   - apiVersion: v2
     appVersion: v0.16.3
-    created: "2026-12-13T21:34:21.915356576Z"
+    created: "2026-12-13T21:35:24.217034497Z"
     description: Helm chart for notification file change trigger
     digest: b92d1a8215f7463023035111044552712683dbd1a11c80af92e64872648175eb
     name: notification-file-change-trigger
@@ -2355,7 +2365,7 @@ entries:
     version: 2.0.30
   - apiVersion: v2
     appVersion: v0.16.2
-    created: "2026-12-13T21:34:21.915047173Z"
+    created: "2026-12-13T21:35:24.214457003Z"
     description: Helm chart for notification file change trigger
     digest: 0062d872e52088bc8b432745802b81f5a4922babe345ac9a5acaf7b37edb2f65
     name: notification-file-change-trigger
@@ -2365,7 +2375,7 @@ entries:
     version: 2.0.29
   - apiVersion: v2
     appVersion: v0.16.1
-    created: "2026-12-13T21:34:21.914793666Z"
+    created: "2026-12-13T21:35:24.213981318Z"
     description: Helm chart for notification file change trigger
     digest: 8ed8de40bf1dbb25c82fa1f016b34ac71fc10d370dbd7a27bedc8d12f5bb0c19
     name: notification-file-change-trigger
@@ -2375,7 +2385,7 @@ entries:
     version: 2.0.28
   - apiVersion: v2
     appVersion: v0.16.1
-    created: "2026-12-13T21:34:21.914514541Z"
+    created: "2026-12-13T21:35:24.213523122Z"
     description: Helm chart for notification file change trigger
     digest: 431e85960dc60e01104b3cd7b476fb746d2afc3abcdb5e516ba8d5aca9375978
     name: notification-file-change-trigger
@@ -2385,7 +2395,7 @@ entries:
     version: 2.0.27
   - apiVersion: v2
     appVersion: v0.16.0
-    created: "2026-12-13T21:34:21.914269281Z"
+    created: "2026-12-13T21:35:24.213011563Z"
     description: Helm chart for notification file change trigger
     digest: d948bf9a30b6a2b14067ec652e91fa3349b56fde6015180a512c3e0cf2aa353b
     name: notification-file-change-trigger
@@ -2396,9 +2406,9 @@ entries:
   notification-server:
   - apiVersion: v2
     appVersion: v0.4.21
-    created: "2026-12-13T21:34:21.921583243Z"
+    created: "2026-12-13T21:35:24.233041338Z"
     description: Helm chart for notification server
-    digest: 9733888642f71dcb79796b14910127af79bfaa308bc0c54e0bfbe9eed583c4bc
+    digest: 3551052eaf9fc8c0e24d85d4720013efa58898f3043ac1a17b2303d83e299c32
     name: notification-server
     type: application
     urls:
@@ -2406,7 +2416,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: v0.4.21
-    created: "2026-12-13T21:34:21.921387301Z"
+    created: "2026-12-13T21:35:24.232446441Z"
     description: Helm chart for notification server
     digest: 562ae493c5a06bad277d509b470ae7012fd65b50e23b78652cb810978c82eb33
     name: notification-server
@@ -2416,7 +2426,7 @@ entries:
     version: 1.0.28
   - apiVersion: v2
     appVersion: v0.4.20
-    created: "2026-12-13T21:34:21.9211982Z"
+    created: "2026-12-13T21:35:24.226229666Z"
     description: Helm chart for notification server
     digest: 1ab1b36a9528cfda32820e5c9594036f6acb89aaba8209e75b823d07235b7821
     name: notification-server
@@ -2426,7 +2436,7 @@ entries:
     version: 1.0.27
   - apiVersion: v2
     appVersion: v0.4.18
-    created: "2026-12-13T21:34:21.920979852Z"
+    created: "2026-12-13T21:35:24.225913547Z"
     description: Helm chart for notification server
     digest: 3c0dc18434d25ccc43a48da02092a7087f86827885a06573250713912b81d34a
     name: notification-server
@@ -2436,7 +2446,7 @@ entries:
     version: 1.0.25
   - apiVersion: v2
     appVersion: v0.4.17
-    created: "2026-12-13T21:34:21.920538998Z"
+    created: "2026-12-13T21:35:24.225605749Z"
     description: Helm chart for notification server
     digest: 6393ce7d8f688ee94addb1e29c2fa67172d711c5b41f5af1904fe10bde5cb2fe
     name: notification-server
@@ -2446,7 +2456,7 @@ entries:
     version: 1.0.24
   - apiVersion: v2
     appVersion: v0.4.16
-    created: "2026-12-13T21:34:21.919215389Z"
+    created: "2026-12-13T21:35:24.225248148Z"
     description: Helm chart for notification server
     digest: df19a16d0f4112f4dfdbfbe4422b710337a2052edda8768c674e399bcffeb008
     name: notification-server
@@ -2456,7 +2466,7 @@ entries:
     version: 1.0.23
   - apiVersion: v2
     appVersion: v0.4.15
-    created: "2026-12-13T21:34:21.918840002Z"
+    created: "2026-12-13T21:35:24.224929076Z"
     description: Helm chart for notification server
     digest: d10264ff8b858c1ba2745eb30c24a88ec5902244a6a6f0057568a7c97c7a15b8
     name: notification-server
@@ -2466,7 +2476,7 @@ entries:
     version: 1.0.22
   - apiVersion: v2
     appVersion: v0.4.14
-    created: "2026-12-13T21:34:21.918450682Z"
+    created: "2026-12-13T21:35:24.224611029Z"
     description: Helm chart for notification server
     digest: 37341da3e50ab68be71206a11692392c37601edd0d950ebbe4e37c2fe911c645
     name: notification-server
@@ -2476,7 +2486,7 @@ entries:
     version: 1.0.21
   - apiVersion: v2
     appVersion: v0.4.14
-    created: "2026-12-13T21:34:21.918206823Z"
+    created: "2026-12-13T21:35:24.224272878Z"
     description: Helm chart for notification server
     digest: 5a1fed299da6680a287e962a87a6ead38b19404e2b822b7de96f4c8703fad5fd
     name: notification-server
@@ -2486,7 +2496,7 @@ entries:
     version: 1.0.20
   - apiVersion: v2
     appVersion: v0.4.13
-    created: "2026-12-13T21:34:21.917923456Z"
+    created: "2026-12-13T21:35:24.223964424Z"
     description: Helm chart for notification server
     digest: 784a59996ab74fe2822c683ddb43a2e0a63fc4a3f98eb8c0646501d83dae7197
     name: notification-server
@@ -2497,9 +2507,9 @@ entries:
   ogr-util:
   - apiVersion: v2
     appVersion: v1.3.10
-    created: "2026-12-13T21:34:21.925132311Z"
+    created: "2026-12-13T21:35:24.240299372Z"
     description: Helm Chart for OGR-Util
-    digest: dc75eeb3022d99ded4fd0270742ade0e6fabbc4b5a52f4847d2b89d869ff19b3
+    digest: a742eb5fee84428786bf8154fdcef41ff135e6d7ddb96d74b2930b717182c9c4
     name: ogr-util
     type: application
     urls:
@@ -2507,7 +2517,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v1.3.9
-    created: "2026-12-13T21:34:21.924833866Z"
+    created: "2026-12-13T21:35:24.23983794Z"
     description: Helm Chart for OGR-Util
     digest: 16e02570bdc874535dc46d13af3d4a591e0d5c89c275e5616fea34116d5c9397
     name: ogr-util
@@ -2517,7 +2527,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v1.3.9
-    created: "2026-12-13T21:34:21.924507758Z"
+    created: "2026-12-13T21:35:24.23933265Z"
     description: Helm Chart for OGR-Util
     digest: d644bedfbcc0a374a6c6ee44729a8e202db5be233d2668e6dc69cfbbe14e8931
     name: ogr-util
@@ -2527,7 +2537,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v1.3.8
-    created: "2026-12-13T21:34:21.924207027Z"
+    created: "2026-12-13T21:35:24.238897175Z"
     description: Helm Chart for OGR-Util
     digest: cc0b90a9962bbb8abe19be3964bc0733edc793b0dc4de470109d7c255af55ed3
     name: ogr-util
@@ -2537,7 +2547,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v1.3.8
-    created: "2026-12-13T21:34:21.923892358Z"
+    created: "2026-12-13T21:35:24.238423082Z"
     description: Helm Chart for OGR-Util
     digest: f6b262555ffdcc488af3428c9caac94a45e3238a9382c6091a20bdde8ae70369
     name: ogr-util
@@ -2547,7 +2557,7 @@ entries:
     version: 1.1.31
   - apiVersion: v2
     appVersion: v1.3.6
-    created: "2026-12-13T21:34:21.923556737Z"
+    created: "2026-12-13T21:35:24.237964501Z"
     description: Helm Chart for OGR-Util
     digest: a65f4cf726c59b59592634f2afeab56a74dde86f1095b68286a46bd97c968663
     name: ogr-util
@@ -2557,7 +2567,7 @@ entries:
     version: 1.1.29
   - apiVersion: v2
     appVersion: v1.3.5
-    created: "2026-12-13T21:34:21.923254399Z"
+    created: "2026-12-13T21:35:24.237455249Z"
     description: Helm Chart for OGR-Util
     digest: eda225007e1930a7a1d22481688b85a3fcf1c5decdc44e61b1d57afe9f070694
     name: ogr-util
@@ -2567,7 +2577,7 @@ entries:
     version: 1.1.28
   - apiVersion: v2
     appVersion: v1.3.4
-    created: "2026-12-13T21:34:21.922911005Z"
+    created: "2026-12-13T21:35:24.236994307Z"
     description: Helm Chart for OGR-Util
     digest: 754e86a6ff9bda6904d916443c69953f1eda56716b79200fc3dd202f34203ba1
     name: ogr-util
@@ -2577,7 +2587,7 @@ entries:
     version: 1.1.27
   - apiVersion: v2
     appVersion: v1.3.3
-    created: "2026-12-13T21:34:21.922575185Z"
+    created: "2026-12-13T21:35:24.234667474Z"
     description: Helm Chart for OGR-Util
     digest: 497f67c6d48ff003e56e21b4a6fccb6d37902ff545efbb61ff421f46efca27a7
     name: ogr-util
@@ -2587,7 +2597,7 @@ entries:
     version: 1.1.26
   - apiVersion: v2
     appVersion: v1.3.2
-    created: "2026-12-13T21:34:21.922267516Z"
+    created: "2026-12-13T21:35:24.234165224Z"
     description: Helm Chart for OGR-Util
     digest: b1fa390faa6de2cedb94346965cfab5ebeeb5597a61c725763dab6e6473ad840
     name: ogr-util
@@ -2597,7 +2607,7 @@ entries:
     version: 1.1.25
   - apiVersion: v2
     appVersion: v1.3.2
-    created: "2026-12-13T21:34:21.921924458Z"
+    created: "2026-12-13T21:35:24.233719634Z"
     description: Helm Chart for OGR-Util
     digest: 04fe32d7eedbcda1d3836ec76d7fba686e783b6a2a92269e5b2abfa2bc109143
     name: ogr-util
@@ -2608,9 +2618,9 @@ entries:
   open-ftth-backup:
   - apiVersion: v2
     appVersion: v0.9.20
-    created: "2026-12-13T21:34:21.929386658Z"
+    created: "2026-12-13T21:35:24.245460592Z"
     description: Helm chart for open-ftth backup
-    digest: c690a459eb4a090ed5b54ca6071d5c93592136423585fc92fab286a816e896be
+    digest: 1bf07d772abf097f4f6a04a6439c2b34a9af40f20e4534527a7d3604580171e9
     name: open-ftth-backup
     type: application
     urls:
@@ -2618,7 +2628,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v0.9.19
-    created: "2026-12-13T21:34:21.928314908Z"
+    created: "2026-12-13T21:35:24.244990644Z"
     description: Helm chart for open-ftth backup
     digest: ef447d0dc63ed7384e83db544b87706ac6f740e0346445515c45021ff7f62158
     name: open-ftth-backup
@@ -2628,7 +2638,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v0.9.19
-    created: "2026-12-13T21:34:21.928005596Z"
+    created: "2026-12-13T21:35:24.244548863Z"
     description: Helm chart for open-ftth backup
     digest: f2a534a74c5092794ec04fdcc1e7fb3edffd732d009c0d5ad3e9eee441d39e9a
     name: open-ftth-backup
@@ -2638,7 +2648,7 @@ entries:
     version: 1.4.27
   - apiVersion: v2
     appVersion: v0.9.18
-    created: "2026-12-13T21:34:21.927609971Z"
+    created: "2026-12-13T21:35:24.244080069Z"
     description: Helm chart for open-ftth backup
     digest: 700f58aaadc00822baee6b039753a24e5ae358eb3a48afe3f8249c62c7a3497d
     name: open-ftth-backup
@@ -2648,7 +2658,7 @@ entries:
     version: 1.4.26
   - apiVersion: v2
     appVersion: v0.9.16
-    created: "2026-12-13T21:34:21.927323651Z"
+    created: "2026-12-13T21:35:24.243632555Z"
     description: Helm chart for open-ftth backup
     digest: 26f7ab390c1e94866a616c67bcaf43f47694f09f894623a7654b1e8c33df5b95
     name: open-ftth-backup
@@ -2658,7 +2668,7 @@ entries:
     version: 1.4.24
   - apiVersion: v2
     appVersion: v0.9.15
-    created: "2026-12-13T21:34:21.927038412Z"
+    created: "2026-12-13T21:35:24.243142208Z"
     description: Helm chart for open-ftth backup
     digest: 8cd2a470f46f49aa6523fe219f31a97805e9ea683c7b70e3a3ed06f784076b10
     name: open-ftth-backup
@@ -2668,7 +2678,7 @@ entries:
     version: 1.4.23
   - apiVersion: v2
     appVersion: v0.9.14
-    created: "2026-12-13T21:34:21.926717968Z"
+    created: "2026-12-13T21:35:24.242699982Z"
     description: Helm chart for open-ftth backup
     digest: 87c94f6c52340f3a03b60ee53f0eee0645cd8d56baf20d971dc53bf6ada65c66
     name: open-ftth-backup
@@ -2678,7 +2688,7 @@ entries:
     version: 1.4.22
   - apiVersion: v2
     appVersion: v0.9.13
-    created: "2026-12-13T21:34:21.926405127Z"
+    created: "2026-12-13T21:35:24.242217074Z"
     description: Helm chart for open-ftth backup
     digest: 9ccaee1a646a96d3d857145b669867e005562321c9d2447c08c7834a10184c17
     name: open-ftth-backup
@@ -2688,7 +2698,7 @@ entries:
     version: 1.4.21
   - apiVersion: v2
     appVersion: v0.9.12
-    created: "2026-12-13T21:34:21.926092633Z"
+    created: "2026-12-13T21:35:24.241781938Z"
     description: Helm chart for open-ftth backup
     digest: d6aa49d98f1d49542090525a4d01056a119bd031abf557cb8c6a641661b2a5f7
     name: open-ftth-backup
@@ -2698,7 +2708,7 @@ entries:
     version: 1.4.20
   - apiVersion: v2
     appVersion: v0.9.12
-    created: "2026-12-13T21:34:21.9257176Z"
+    created: "2026-12-13T21:35:24.241280964Z"
     description: Helm chart for open-ftth backup
     digest: 024e5b304a8bb41180352d81fbbb47b6b3fea587143b3b62e8ef801066108dd2
     name: open-ftth-backup
@@ -2708,7 +2718,7 @@ entries:
     version: 1.4.19
   - apiVersion: v2
     appVersion: v0.9.11
-    created: "2026-12-13T21:34:21.925429825Z"
+    created: "2026-12-13T21:35:24.240789636Z"
     description: Helm chart for open-ftth backup
     digest: eefd39e7d10e2db0289e5be371f8cdaa2d60ced3dc269ed8118b416e040d7edb
     name: open-ftth-backup
@@ -2719,7 +2729,7 @@ entries:
   open-ftth-tile-data-extract:
   - apiVersion: v2
     appVersion: v1.4.0
-    created: "2026-12-13T21:34:21.930089889Z"
+    created: "2026-12-13T21:35:24.245792115Z"
     description: A helm chart for open ftth tile data extract
     digest: f9d63e7086425e62ec1464577381b7d2a5acefa82edf20bebe50f81d0955b748
     name: open-ftth-tile-data-extract
@@ -2730,7 +2740,7 @@ entries:
   openftth:
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.943618651Z"
+    created: "2026-12-13T21:35:24.264156428Z"
     description: A Helm chart for openftth
     digest: dcf6a03cee6cab8e1dabc0ed72d04e6a3076e9a11009cc9d900b690e84e43022
     name: openftth
@@ -2740,7 +2750,7 @@ entries:
     version: 0.18.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.943301667Z"
+    created: "2026-12-13T21:35:24.263639417Z"
     description: A Helm chart for openftth
     digest: 7d872f18fab3192dfdb79fa2064a3d477a4465bd50bcdb0246330e6aca9b7cba
     name: openftth
@@ -2750,7 +2760,7 @@ entries:
     version: 0.17.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.942877722Z"
+    created: "2026-12-13T21:35:24.263029134Z"
     description: A Helm chart for openftth
     digest: 2474d53664374f37d9f2e1c9fbde957cdc9a393e610cdecebf3ae8db1f9a5558
     name: openftth
@@ -2760,7 +2770,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.941940404Z"
+    created: "2026-12-13T21:35:24.262019314Z"
     description: A Helm chart for openftth
     digest: 57673a5c701ac0b63d54ff8b9974124c8e04a7d4d83edfdbbe44ec23030dc802
     name: openftth
@@ -2770,7 +2780,7 @@ entries:
     version: 0.15.1
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.939846715Z"
+    created: "2026-12-13T21:35:24.260471321Z"
     description: A Helm chart for openftth
     digest: 6710541ef59041098bb35c94df4528aa65fa503eba9f421f2e2bde8309e1f264
     name: openftth
@@ -2780,7 +2790,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.938946936Z"
+    created: "2026-12-13T21:35:24.259052221Z"
     description: A Helm chart for openftth
     digest: 7bcc9ce29aca59bfbb564569a5d6da6526f920e722a85c2b8e8ed06fbd2d41b1
     name: openftth
@@ -2790,7 +2800,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.936971019Z"
+    created: "2026-12-13T21:35:24.256995381Z"
     description: A Helm chart for openftth
     digest: a3f23184a90e7ac7e5dbef281ffcab98ded85b223949b882b857abe6cf0e0154
     name: openftth
@@ -2800,7 +2810,7 @@ entries:
     version: 0.13.35
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.935194554Z"
+    created: "2026-12-13T21:35:24.254717Z"
     description: A Helm chart for openftth
     digest: 1aaec7b1f6f915a9b6f8a0c846fb6e3cecd7cbe70fb67c50bdb064d8afbfb47c
     name: openftth
@@ -2810,7 +2820,7 @@ entries:
     version: 0.13.34
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.933651696Z"
+    created: "2026-12-13T21:35:24.252335938Z"
     description: A Helm chart for openftth
     digest: 9b068edf2c263074dd3c565ca0685b32eec79398c1ede0e36880dba202ffb2d1
     name: openftth
@@ -2820,7 +2830,7 @@ entries:
     version: 0.13.33
   - apiVersion: v2
     appVersion: 0.5.0
-    created: "2026-12-13T21:34:21.931862347Z"
+    created: "2026-12-13T21:35:24.248003548Z"
     description: A Helm chart for openftth
     digest: a0143275d41e50512c86bf5ec67e7da0953eb7749007ba39f8121aff50d9da0b
     name: openftth
@@ -2831,9 +2841,9 @@ entries:
   openftth-api-gateway:
   - apiVersion: v2
     appVersion: v8.27.1
-    created: "2026-12-13T21:34:21.947621849Z"
+    created: "2026-12-13T21:35:24.273733936Z"
     description: A Helm chart for api-gateway
-    digest: 697eaadc7de2513d806460d604149c4c869b48bba2ada491d8909a2bce4c137c
+    digest: 8e4e43992d4366511f352669c4e04d67cf08b2227d7e10204aeeb23eeb8aca01
     name: openftth-api-gateway
     type: application
     urls:
@@ -2841,7 +2851,7 @@ entries:
     version: 1.6.1
   - apiVersion: v2
     appVersion: v8.27.0
-    created: "2026-12-13T21:34:21.947260129Z"
+    created: "2026-12-13T21:35:24.273122243Z"
     description: A Helm chart for api-gateway
     digest: d73c5184dd53afaf80f16b5daa67c67a653354907164ffb2b8daaf5d8dc243f0
     name: openftth-api-gateway
@@ -2851,7 +2861,7 @@ entries:
     version: 1.6.0
   - apiVersion: v2
     appVersion: v8.27.0
-    created: "2026-12-13T21:34:21.944700038Z"
+    created: "2026-12-13T21:35:24.266238392Z"
     description: A Helm chart for api-gateway
     digest: abb8ea588f11bf4bf4e944ff03e3fd121dbbf99a18b7583b1a414f8c14f3e6a1
     name: openftth-api-gateway
@@ -2861,7 +2871,7 @@ entries:
     version: 1.5.12
   - apiVersion: v2
     appVersion: v8.26.0
-    created: "2026-12-13T21:34:21.944274511Z"
+    created: "2026-12-13T21:35:24.26554388Z"
     description: A Helm chart for api-gateway
     digest: 5923b49c95ff7746b24fd67069e69fb17384ad88f29348b0eb4fa3fe71489e7b
     name: openftth-api-gateway
@@ -2871,7 +2881,7 @@ entries:
     version: 1.5.11
   - apiVersion: v2
     appVersion: v8.25.0
-    created: "2026-12-13T21:34:21.943958322Z"
+    created: "2026-12-13T21:35:24.264834794Z"
     description: A Helm chart for api-gateway
     digest: 77b86ee4168d64969e45aa9512653250ad26c60af3e856c3bc0ad87975eaef2f
     name: openftth-api-gateway
@@ -2881,7 +2891,7 @@ entries:
     version: 1.5.10
   - apiVersion: v2
     appVersion: v8.24.1
-    created: "2026-12-13T21:34:21.946924312Z"
+    created: "2026-12-13T21:35:24.269390246Z"
     description: A Helm chart for api-gateway
     digest: d33cd801f1e9fadaa9a5ba530ad907c4260f4be03bc43fb451c59200e0ffda6e
     name: openftth-api-gateway
@@ -2891,7 +2901,7 @@ entries:
     version: 1.5.9
   - apiVersion: v2
     appVersion: v8.24.0
-    created: "2026-12-13T21:34:21.946548678Z"
+    created: "2026-12-13T21:35:24.268809669Z"
     description: A Helm chart for api-gateway
     digest: 44e8251a2c913ed71f36b66541f8bc16abc04a5e3ec491c3c2a0945c90d91514
     name: openftth-api-gateway
@@ -2901,7 +2911,7 @@ entries:
     version: 1.5.8
   - apiVersion: v2
     appVersion: v8.23.3
-    created: "2026-12-13T21:34:21.946210804Z"
+    created: "2026-12-13T21:35:24.268271427Z"
     description: A Helm chart for api-gateway
     digest: 2b090a5255b86ef7476368c732ae20e432030c80c88070a818a3da2fbe42abc8
     name: openftth-api-gateway
@@ -2911,7 +2921,7 @@ entries:
     version: 1.5.7
   - apiVersion: v2
     appVersion: v8.23.1
-    created: "2026-12-13T21:34:21.945918132Z"
+    created: "2026-12-13T21:35:24.267767979Z"
     description: A Helm chart for api-gateway
     digest: a3e0047190fd46a912fc4a1a3bde8429db985fbc6ce9664276a7442494a7e97d
     name: openftth-api-gateway
@@ -2921,7 +2931,7 @@ entries:
     version: 1.5.5
   - apiVersion: v2
     appVersion: v8.23.0
-    created: "2026-12-13T21:34:21.945544845Z"
+    created: "2026-12-13T21:35:24.267268061Z"
     description: A Helm chart for api-gateway
     digest: 9ff1ac69c8d772840b871157c5982e9dc036fe8eb1e4ab8366c11cb52f8d4831
     name: openftth-api-gateway
@@ -2931,7 +2941,7 @@ entries:
     version: 1.5.4
   - apiVersion: v2
     appVersion: v8.22.3
-    created: "2026-12-13T21:34:21.945210277Z"
+    created: "2026-12-13T21:35:24.266819374Z"
     description: A Helm chart for api-gateway
     digest: cfc092f2cd4bd3421e47960ad4c20e4dbffe9724b0016a5917dcaead22d82668
     name: openftth-api-gateway
@@ -2942,9 +2952,9 @@ entries:
   openftth-frontend:
   - apiVersion: v2
     appVersion: v11.9.1
-    created: "2026-12-13T21:34:21.952269318Z"
+    created: "2026-12-13T21:35:24.282260537Z"
     description: A Helm chart for openftth-frontend
-    digest: 1a8890d2392dc87b9b594e781c9003fae366891fb765e447350148cf9a7e18a9
+    digest: 685fb5972c01efcb5c236a2f9edacc5969b8d5168925cdccc20bc89c513099fd
     name: openftth-frontend
     type: application
     urls:
@@ -2952,7 +2962,7 @@ entries:
     version: 1.8.1
   - apiVersion: v2
     appVersion: v11.9.0
-    created: "2026-12-13T21:34:21.951628864Z"
+    created: "2026-12-13T21:35:24.281709114Z"
     description: A Helm chart for openftth-frontend
     digest: 69c486f3ebe0f395cfcf7aa7236de6bef1667bdd6e8e8f66b9a4f82629cdeb96
     name: openftth-frontend
@@ -2962,7 +2972,7 @@ entries:
     version: 1.8.0
   - apiVersion: v2
     appVersion: v11.9.0
-    created: "2026-12-13T21:34:21.950497801Z"
+    created: "2026-12-13T21:35:24.281216785Z"
     description: A Helm chart for openftth-frontend
     digest: 9713abf0979757712458cf0858ffe32dc054cbf8c26603cc5240563173a15c69
     name: openftth-frontend
@@ -2972,7 +2982,7 @@ entries:
     version: 1.7.5
   - apiVersion: v2
     appVersion: v11.8.3
-    created: "2026-12-13T21:34:21.950058883Z"
+    created: "2026-12-13T21:35:24.280731147Z"
     description: A Helm chart for openftth-frontend
     digest: a707dd45d1374ac80661e8b983e80e2d038eaca7e0aa421998ca0b53837c1d2f
     name: openftth-frontend
@@ -2982,7 +2992,7 @@ entries:
     version: 1.7.4
   - apiVersion: v2
     appVersion: v11.8.2
-    created: "2026-12-13T21:34:21.949702371Z"
+    created: "2026-12-13T21:35:24.280209065Z"
     description: A Helm chart for openftth-frontend
     digest: 90d2411346c0a11357189d8b8c89ea70ddf91f03bfc8280640758e9570cfad5d
     name: openftth-frontend
@@ -2992,7 +3002,7 @@ entries:
     version: 1.7.3
   - apiVersion: v2
     appVersion: v11.8.1
-    created: "2026-12-13T21:34:21.949327074Z"
+    created: "2026-12-13T21:35:24.27962201Z"
     description: A Helm chart for openftth-frontend
     digest: cad75de194d69c9a6eaf32317847ff6f27b3f9fb87bda7d49ab9bfcefcb68f34
     name: openftth-frontend
@@ -3002,7 +3012,7 @@ entries:
     version: 1.7.2
   - apiVersion: v2
     appVersion: v11.8.0
-    created: "2026-12-13T21:34:21.949064963Z"
+    created: "2026-12-13T21:35:24.276085072Z"
     description: A Helm chart for openftth-frontend
     digest: a882b79f0e31074d342db7447c1262d5ff198bc6de8f527ec5ee5b6b122099bd
     name: openftth-frontend
@@ -3012,7 +3022,7 @@ entries:
     version: 1.7.1
   - apiVersion: v2
     appVersion: v11.7.3
-    created: "2026-12-13T21:34:21.948797537Z"
+    created: "2026-12-13T21:35:24.275610688Z"
     description: A Helm chart for openftth-frontend
     digest: 7544471b369a2a67eed7dc7fd7417060d16981f28251f2b716dededa0dd7bc7e
     name: openftth-frontend
@@ -3022,7 +3032,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: v11.7.3
-    created: "2026-12-13T21:34:21.948510188Z"
+    created: "2026-12-13T21:35:24.275134189Z"
     description: A Helm chart for openftth-frontend
     digest: 620950d3d7712f18538638654707f850d025b4e72f35f0dbf665716f57098dd9
     name: openftth-frontend
@@ -3032,7 +3042,7 @@ entries:
     version: 1.6.39
   - apiVersion: v2
     appVersion: v11.7.1
-    created: "2026-12-13T21:34:21.948243228Z"
+    created: "2026-12-13T21:35:24.274674876Z"
     description: A Helm chart for openftth-frontend
     digest: 77d4da9d8dd6ed4bda48143332739c1562e0d4733cb006d419a6af5defb8f416
     name: openftth-frontend
@@ -3042,7 +3052,7 @@ entries:
     version: 1.6.37
   - apiVersion: v2
     appVersion: v11.7.0
-    created: "2026-12-13T21:34:21.947922784Z"
+    created: "2026-12-13T21:35:24.274192763Z"
     description: A Helm chart for openftth-frontend
     digest: e6acf9aaeeb15378b00e1d4c3278b2cda530dd9a43d97bc45f399f5cab533ccb
     name: openftth-frontend
@@ -3053,9 +3063,9 @@ entries:
   openftth-reporting:
   - apiVersion: v2
     appVersion: v0.3.20
-    created: "2026-12-13T21:34:21.954814872Z"
+    created: "2026-12-13T21:35:24.292538915Z"
     description: Helm chart for openftth reporting
-    digest: 2d8781bdccdee365f4a457e77b7c4509f1bf3ee9b5a4a1b6891a7c4f53edfc02
+    digest: 0b5ac6d82bbe4cb7818a5ca011bba4dd9e4b92475974b066c10cae288cf55fab
     name: openftth-reporting
     type: application
     urls:
@@ -3063,7 +3073,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v0.3.20
-    created: "2026-12-13T21:34:21.954555398Z"
+    created: "2026-12-13T21:35:24.291729684Z"
     description: Helm chart for openftth reporting
     digest: 66fbd4d129769532141e8bc7a87597ea6b5a2f9c938fde58e10d155df83ce977
     name: openftth-reporting
@@ -3073,7 +3083,7 @@ entries:
     version: 1.1.27
   - apiVersion: v2
     appVersion: v0.3.19
-    created: "2026-12-13T21:34:21.954329639Z"
+    created: "2026-12-13T21:35:24.288040626Z"
     description: Helm chart for openftth reporting
     digest: 6010b09cd025cb3d9b34241c87bdffb3686508fa7053be5253c91ef30bab3c5e
     name: openftth-reporting
@@ -3083,7 +3093,7 @@ entries:
     version: 1.1.26
   - apiVersion: v2
     appVersion: v0.3.17
-    created: "2026-12-13T21:34:21.95409804Z"
+    created: "2026-12-13T21:35:24.287448825Z"
     description: Helm chart for openftth reporting
     digest: aa076107845f61fc8a05fde438ac1e6f9172814eddd4bc76233b1f5b39dcc5b3
     name: openftth-reporting
@@ -3093,7 +3103,7 @@ entries:
     version: 1.1.24
   - apiVersion: v2
     appVersion: v0.3.16
-    created: "2026-12-13T21:34:21.95386323Z"
+    created: "2026-12-13T21:35:24.28691022Z"
     description: Helm chart for openftth reporting
     digest: 07c837d834e1af6d9b71167ebafca887995e6e231a89cb5cd8b57c91c0bc2bc1
     name: openftth-reporting
@@ -3103,7 +3113,7 @@ entries:
     version: 1.1.23
   - apiVersion: v2
     appVersion: v0.3.15
-    created: "2026-12-13T21:34:21.953594875Z"
+    created: "2026-12-13T21:35:24.286302553Z"
     description: Helm chart for openftth reporting
     digest: 4fc5eb81c7080ae170ec46d5bc8cd2f690da9b5bfb67563e305ed24191db62a6
     name: openftth-reporting
@@ -3113,7 +3123,7 @@ entries:
     version: 1.1.22
   - apiVersion: v2
     appVersion: v0.3.14
-    created: "2026-12-13T21:34:21.953351414Z"
+    created: "2026-12-13T21:35:24.285673126Z"
     description: Helm chart for openftth reporting
     digest: 9cb9346ca2add2eed2dae72cdcea67fefa9b5978fc83c5a8d8c561045e645c2d
     name: openftth-reporting
@@ -3123,7 +3133,7 @@ entries:
     version: 1.1.21
   - apiVersion: v2
     appVersion: v0.3.13
-    created: "2026-12-13T21:34:21.953116931Z"
+    created: "2026-12-13T21:35:24.283548799Z"
     description: Helm chart for openftth reporting
     digest: 51f5178ff9b40a3e7642cfeb9f2742008ede7e3d0436d177e53d3679910ec502
     name: openftth-reporting
@@ -3133,7 +3143,7 @@ entries:
     version: 1.1.20
   - apiVersion: v2
     appVersion: v0.3.13
-    created: "2026-12-13T21:34:21.952858588Z"
+    created: "2026-12-13T21:35:24.283123231Z"
     description: Helm chart for openftth reporting
     digest: c26f18a749d02b5aae3da46e3c578752e2a487d07379c99f2f36e77874a9ffad
     name: openftth-reporting
@@ -3143,7 +3153,7 @@ entries:
     version: 1.1.19
   - apiVersion: v2
     appVersion: v0.3.12
-    created: "2026-12-13T21:34:21.952570612Z"
+    created: "2026-12-13T21:35:24.282734957Z"
     description: Helm chart for openftth reporting
     digest: b95c206604be39f38068cae4a02d89a2aa687f8bc47e9ef18d667309f33322dd
     name: openftth-reporting
@@ -3154,9 +3164,9 @@ entries:
   openftth-specification-importer:
   - apiVersion: v2
     appVersion: v0.10.19
-    created: "2026-12-13T21:34:21.958170453Z"
+    created: "2026-12-13T21:35:24.296613394Z"
     description: Helm chart for OpenFTTH specification importer
-    digest: c9e3a5d12b1d5ccd61f1c49823640f1060140b95290bbc728224b74775e69799
+    digest: 9e4a5eed458a013f8ee9df9654e3ff3aa361f05842a627c621ce01f3e6720983
     name: openftth-specification-importer
     type: application
     urls:
@@ -3164,7 +3174,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v0.10.19
-    created: "2026-12-13T21:34:21.957735105Z"
+    created: "2026-12-13T21:35:24.296171773Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 192f89031d39cb5b100bfb1d7d147e4d2c7a6978a79469d582ba4063c76db625
     name: openftth-specification-importer
@@ -3174,7 +3184,7 @@ entries:
     version: 1.2.31
   - apiVersion: v2
     appVersion: v0.10.18
-    created: "2026-12-13T21:34:21.95735274Z"
+    created: "2026-12-13T21:35:24.295795406Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 27ac66bfd575cd6829ca1d33485ffd0f76c6cee0399877cecf562de6a6a890ee
     name: openftth-specification-importer
@@ -3184,7 +3194,7 @@ entries:
     version: 1.2.30
   - apiVersion: v2
     appVersion: v0.10.16
-    created: "2026-12-13T21:34:21.956947144Z"
+    created: "2026-12-13T21:35:24.295361023Z"
     description: Helm chart for OpenFTTH specification importer
     digest: ca80cd676bbb3ef2b07d6fabf95a355d93a8f113cd5bd1f059adacc4c4ca5d7f
     name: openftth-specification-importer
@@ -3194,7 +3204,7 @@ entries:
     version: 1.2.28
   - apiVersion: v2
     appVersion: v0.10.15
-    created: "2026-12-13T21:34:21.956489381Z"
+    created: "2026-12-13T21:35:24.295021264Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 4ecccf7b5e77fa63f915f2b746b1617bc3e908e9b8dfcbe8a73a074d034edfc9
     name: openftth-specification-importer
@@ -3204,7 +3214,7 @@ entries:
     version: 1.2.27
   - apiVersion: v2
     appVersion: v0.10.14
-    created: "2026-12-13T21:34:21.956118132Z"
+    created: "2026-12-13T21:35:24.294641347Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 8b9e811db37d5a5925f80027439713b85f70a7279aa8f4f497be7a7367a9ab61
     name: openftth-specification-importer
@@ -3214,7 +3224,7 @@ entries:
     version: 1.2.26
   - apiVersion: v2
     appVersion: v0.10.13
-    created: "2026-12-13T21:34:21.95579101Z"
+    created: "2026-12-13T21:35:24.29421144Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 749f8e7b8bed3a5fe79028302a74bf53411b0d1367caaa12eb306aa7a70c96f9
     name: openftth-specification-importer
@@ -3224,7 +3234,7 @@ entries:
     version: 1.2.25
   - apiVersion: v2
     appVersion: v0.10.12
-    created: "2026-12-13T21:34:21.955530025Z"
+    created: "2026-12-13T21:35:24.293802916Z"
     description: Helm chart for OpenFTTH specification importer
     digest: f0a136e2887b82c95e36aaa696f51c28eef7942cf17e721347f0b86991b8f1be
     name: openftth-specification-importer
@@ -3234,7 +3244,7 @@ entries:
     version: 1.2.24
   - apiVersion: v2
     appVersion: v0.10.12
-    created: "2026-12-13T21:34:21.955287963Z"
+    created: "2026-12-13T21:35:24.293356782Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 769e7318a75ad82b6b7ee3eeeb12af555a0df2f6b6d8e7085ca2e806bea62eda
     name: openftth-specification-importer
@@ -3244,7 +3254,7 @@ entries:
     version: 1.2.23
   - apiVersion: v2
     appVersion: v0.10.11
-    created: "2026-12-13T21:34:21.955052526Z"
+    created: "2026-12-13T21:35:24.292954659Z"
     description: Helm chart for OpenFTTH specification importer
     digest: 41d21c8c4d1d9041dad79e684806ab44b6da32e721b658e96ab27c08028ab113
     name: openftth-specification-importer
@@ -3255,9 +3265,9 @@ entries:
   pgbouncer:
   - apiVersion: v2
     appVersion: 1.26.1-r0
-    created: "2026-12-13T21:34:21.965315055Z"
+    created: "2026-12-13T21:35:24.305948336Z"
     description: Helm chart for pg-bouncer.
-    digest: 9250bf7ef61c3f6a6af1b6d142cd7efe28a91f7d2dd833a292c55cd3e060dba4
+    digest: 67836662d9a4c462bf3585429548ece4ba7c83a86ee63b2c7d5f726c7abdb046
     name: pgbouncer
     type: application
     urls:
@@ -3265,7 +3275,7 @@ entries:
     version: 3.15.0
   - apiVersion: v2
     appVersion: 1.26.1-r0
-    created: "2026-12-13T21:34:21.964649292Z"
+    created: "2026-12-13T21:35:24.305298764Z"
     description: Helm chart for pg-bouncer.
     digest: 7cdf1849ad9b085b5059ddf6ac073b6a179527852d4a71c85e81c9f05fad60ee
     name: pgbouncer
@@ -3275,7 +3285,7 @@ entries:
     version: 3.14.5
   - apiVersion: v2
     appVersion: 1.26.1-r0
-    created: "2026-12-13T21:34:21.964009494Z"
+    created: "2026-12-13T21:35:24.304682593Z"
     description: Helm chart for pg-bouncer.
     digest: c43adfbffcc5a758ca7a219247a28ad8df2515baa1afb1a3426a9b35d5392445
     name: pgbouncer
@@ -3285,7 +3295,7 @@ entries:
     version: 3.14.4
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.963379151Z"
+    created: "2026-12-13T21:35:24.303960014Z"
     description: Helm chart for pg-bouncer.
     digest: 2da4ac3dc6d92e8d7a939e7d37b7813e2fa6296ae7c03b5f2b5923e5d6b516bc
     name: pgbouncer
@@ -3295,7 +3305,7 @@ entries:
     version: 3.14.3
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.962715464Z"
+    created: "2026-12-13T21:35:24.303179986Z"
     description: Helm chart for pg-bouncer.
     digest: b242051efd3cd9eb4c59ec99fb20752422769720989ec4de796bab60264627c8
     name: pgbouncer
@@ -3305,7 +3315,7 @@ entries:
     version: 3.14.2
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.961730825Z"
+    created: "2026-12-13T21:35:24.299384101Z"
     description: Helm chart for pg-bouncer.
     digest: 904648420299eb41c8099239419075c0c0116472aedb8f74fd741f547d3ef75a
     name: pgbouncer
@@ -3315,7 +3325,7 @@ entries:
     version: 3.14.1
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.960552533Z"
+    created: "2026-12-13T21:35:24.298839148Z"
     description: Helm chart for pg-bouncer.
     digest: 653de489c49e3b420879c83c2867dab4fe335fa99ba979ce8569af78357ce223
     name: pgbouncer
@@ -3325,7 +3335,7 @@ entries:
     version: 3.14.0
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.959969533Z"
+    created: "2026-12-13T21:35:24.298276049Z"
     description: Helm chart for pg-bouncer.
     digest: 7848f1def09f995ff1500cbb4f17908e30a06b10d16ee9aba93fc4af297cd474
     name: pgbouncer
@@ -3335,7 +3345,7 @@ entries:
     version: 3.13.0
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.959374839Z"
+    created: "2026-12-13T21:35:24.29776118Z"
     description: Helm chart for pg-bouncer.
     digest: 4cac8a85007a9292d1ee766731b49ae425d20b242ea0686b7486676022d1f984
     name: pgbouncer
@@ -3345,7 +3355,7 @@ entries:
     version: 3.12.0
   - apiVersion: v2
     appVersion: 1.25.2-r0
-    created: "2026-12-13T21:34:21.958795354Z"
+    created: "2026-12-13T21:35:24.297165303Z"
     description: Helm chart for pg-bouncer.
     digest: 13cd64ea3e5e54e17144cd092e03b3a6372438998c299fa17d143ced20cddfac
     name: pgbouncer
@@ -3356,9 +3366,9 @@ entries:
   pod-failure-notifier:
   - apiVersion: v2
     appVersion: v0.14.10
-    created: "2026-12-13T21:34:21.969961769Z"
+    created: "2026-12-13T21:35:24.315042814Z"
     description: Pod failure notifier
-    digest: f9892be21da3d433c5c395cb8cdc90fe3f168bc0f5352d373e33db6953b4c090
+    digest: 2abb42009c4e50325f4fc33d1c59fda889220f01a0b209bb9585ff4a0ab2165e
     name: pod-failure-notifier
     type: application
     urls:
@@ -3366,7 +3376,7 @@ entries:
     version: 1.8.1
   - apiVersion: v2
     appVersion: v0.14.9
-    created: "2026-12-13T21:34:21.969510923Z"
+    created: "2026-12-13T21:35:24.314483254Z"
     description: Pod failure notifier
     digest: 9bed848877578e6aa78d9a99fcd117949ac9bd729897dffd48569aa0568de85f
     name: pod-failure-notifier
@@ -3376,7 +3386,7 @@ entries:
     version: 1.8.0
   - apiVersion: v2
     appVersion: v0.14.9
-    created: "2026-12-13T21:34:21.9690866Z"
+    created: "2026-12-13T21:35:24.313904407Z"
     description: Pod failure notifier
     digest: 246b6653af32bd2f2218a81ce016a776719f0d7ed95c19414dba99da636b0214
     name: pod-failure-notifier
@@ -3386,7 +3396,7 @@ entries:
     version: 1.7.8
   - apiVersion: v2
     appVersion: v0.14.8
-    created: "2026-12-13T21:34:21.968658814Z"
+    created: "2026-12-13T21:35:24.31334603Z"
     description: Pod failure notifier
     digest: 45790104660c5797326385820546b204020efeab76e8bf614cc0a8ef6dbf7b44
     name: pod-failure-notifier
@@ -3396,7 +3406,7 @@ entries:
     version: 1.7.7
   - apiVersion: v2
     appVersion: v0.14.6
-    created: "2026-12-13T21:34:21.968275202Z"
+    created: "2026-12-13T21:35:24.31274071Z"
     description: Pod failure notifier
     digest: 18e5ee304d87e7689a9a185d75a05eadfe7044938dcf085e7ddd581f63fd5b5d
     name: pod-failure-notifier
@@ -3406,7 +3416,7 @@ entries:
     version: 1.7.5
   - apiVersion: v2
     appVersion: v0.14.5
-    created: "2026-12-13T21:34:21.967883208Z"
+    created: "2026-12-13T21:35:24.312162411Z"
     description: Pod failure notifier
     digest: 35724adbfa816dd9ddf59d3d4bb9a8d0eccbd7e246818b03c087cf61dd2c80df
     name: pod-failure-notifier
@@ -3416,7 +3426,7 @@ entries:
     version: 1.7.4
   - apiVersion: v2
     appVersion: v0.14.4
-    created: "2026-12-13T21:34:21.967466693Z"
+    created: "2026-12-13T21:35:24.310570455Z"
     description: Pod failure notifier
     digest: 51b97044fa067338a833dd0d98f08fd6023c59ad8dcd4411d525f8182dce2c6c
     name: pod-failure-notifier
@@ -3426,7 +3436,7 @@ entries:
     version: 1.7.3
   - apiVersion: v2
     appVersion: v0.14.3
-    created: "2026-12-13T21:34:21.967059492Z"
+    created: "2026-12-13T21:35:24.307757569Z"
     description: Pod failure notifier
     digest: a2fb5d1a4f6e9d1bf300709072102c41df69109d9145911650afe9e69d3b3933
     name: pod-failure-notifier
@@ -3436,7 +3446,7 @@ entries:
     version: 1.7.2
   - apiVersion: v2
     appVersion: v0.14.2
-    created: "2026-12-13T21:34:21.966628855Z"
+    created: "2026-12-13T21:35:24.307263076Z"
     description: Pod failure notifier
     digest: 4a77c5da792c3d707fcbd4b37246ea9579ad37313230c07dc05477a6bd1d19d7
     name: pod-failure-notifier
@@ -3446,7 +3456,7 @@ entries:
     version: 1.7.1
   - apiVersion: v2
     appVersion: v0.14.1
-    created: "2026-12-13T21:34:21.96622355Z"
+    created: "2026-12-13T21:35:24.306841326Z"
     description: Pod failure notifier
     digest: db8658b56ca61a3ab1667f00e5e9114d45286c14247866897d661089167d9866
     name: pod-failure-notifier
@@ -3456,7 +3466,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: v0.14.1
-    created: "2026-12-13T21:34:21.965821111Z"
+    created: "2026-12-13T21:35:24.306383476Z"
     description: Pod failure notifier
     digest: 01a25cdf4f600fe696acf2b2d3e0ea871db052304a83641763e9841f38f8674a
     name: pod-failure-notifier
@@ -3467,9 +3477,9 @@ entries:
   postgis:
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.976495036Z"
+    created: "2026-12-13T21:35:24.32283128Z"
     description: Helm chart for PostgreSQL with GIS extension.
-    digest: 0763de76d7ac64655e7ed89ac405a05b251dc14caee800268afc41c6b9cd17f4
+    digest: 4ddaf8cfcbc4cd24e64d1acfcebbe8ff84a74f23c92e6571d1c8c49b6f897491
     name: postgis
     type: application
     urls:
@@ -3477,7 +3487,7 @@ entries:
     version: 4.2.0
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.975920731Z"
+    created: "2026-12-13T21:35:24.321685317Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: eb94438294d73af990463187c9f38dbb7eca66855c5a3b6410fde5367621fa9c
     name: postgis
@@ -3487,7 +3497,7 @@ entries:
     version: 4.1.3
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.975001997Z"
+    created: "2026-12-13T21:35:24.320989014Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: 13d3b0a7cce90371d3da32732b8cfcb2569b30a3e7d2b7fe7c4f57d4762361a7
     name: postgis
@@ -3497,7 +3507,7 @@ entries:
     version: 4.1.2
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.973974455Z"
+    created: "2026-12-13T21:35:24.320044468Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: cbafb234537999f8b45a6553af9dea3c1f512898f2bd5921f74ca7eeab62fa48
     name: postgis
@@ -3507,7 +3517,7 @@ entries:
     version: 4.1.1
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.973388284Z"
+    created: "2026-12-13T21:35:24.31898971Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: c619d072092c42f36e248fed8f0f5256d19203c3bfbf97a0656671722c63a0cb
     name: postgis
@@ -3517,7 +3527,7 @@ entries:
     version: 4.1.0
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.972833565Z"
+    created: "2026-12-13T21:35:24.318312484Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: 6b751b4ac1a4c94b03c73071f09ad12a4ab9c31041cf9d1257a3586866cce9d5
     name: postgis
@@ -3527,7 +3537,7 @@ entries:
     version: 4.0.3
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.972274346Z"
+    created: "2026-12-13T21:35:24.31769111Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: 0b3e45f3a103012d6994119f507e5f4332b3c9f31f452928f60cec176c43f331
     name: postgis
@@ -3537,7 +3547,7 @@ entries:
     version: 4.0.2
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.971681697Z"
+    created: "2026-12-13T21:35:24.316999368Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: 3531ea52acc03988f209c45ff68d4759b718fc3ab04e46ea8290bbc216090886
     name: postgis
@@ -3547,7 +3557,7 @@ entries:
     version: 4.0.1
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.971096317Z"
+    created: "2026-12-13T21:35:24.316365107Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: f94a027a5ce79a4cf4b8bcfb3edd8c0b0186084b1308f962fec0e667bb48b762
     name: postgis
@@ -3557,7 +3567,7 @@ entries:
     version: 4.0.0
   - apiVersion: v2
     appVersion: 18.6-3.7.0
-    created: "2026-12-13T21:34:21.970522736Z"
+    created: "2026-12-13T21:35:24.315755487Z"
     description: Helm chart for PostgreSQL with GIS extension.
     digest: bdbde6be313f35ae6ecb38d18825cb6d026d3c9fd4579280babff41919441963
     name: postgis
@@ -3568,9 +3578,9 @@ entries:
   postgres-client-cronjob:
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.978410196Z"
+    created: "2026-12-13T21:35:24.326076012Z"
     description: Helm chart for running a command using postgres-client on a schedule.
-    digest: 0f00dcae425664356cf61120883269d0bb9b059525977b2facb24fa57c48200b
+    digest: 127ccbf6996180246ff0821eba42546edf404ac683b7795c1cca800a30a59b54
     name: postgres-client-cronjob
     type: application
     urls:
@@ -3578,7 +3588,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.977996791Z"
+    created: "2026-12-13T21:35:24.325565034Z"
     description: Helm chart for running a command using postgres-client on a schedule.
     digest: 84cf341101b879662380766574add27bfad69195fa3982f03011e2c0781c7ad2
     name: postgres-client-cronjob
@@ -3588,7 +3598,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.977520671Z"
+    created: "2026-12-13T21:35:24.325076847Z"
     description: Helm chart for running a command using postgres-client on a schedule.
     digest: 00b01bcff28f0d8feb853bc0078f36260f00a456b34db7f50a472a21b371ab1d
     name: postgres-client-cronjob
@@ -3598,7 +3608,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: "16"
-    created: "2026-12-13T21:34:21.977179399Z"
+    created: "2026-12-13T21:35:24.324589177Z"
     description: Helm chart for running a command using postgres-client on a schedule.
     digest: b19ad866385cd8b11ea2954c4dd69b6e5595698fbe19877b7f7024d9783e2d8d
     name: postgres-client-cronjob
@@ -3608,7 +3618,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: "16"
-    created: "2026-12-13T21:34:21.976838778Z"
+    created: "2026-12-13T21:35:24.323346002Z"
     description: Helm chart for running a command using postgres-client on a schedule.
     digest: b62bb0cf29fe1635dd6e27cb30d69ebe935056ebaf76f0cf7c29198c70296117
     name: postgres-client-cronjob
@@ -3619,9 +3629,9 @@ entries:
   postgres-script-runner:
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.979658541Z"
+    created: "2026-12-13T21:35:24.335640707Z"
     description: Helm chart for running scripts using postgres-client.
-    digest: 48da72949bd121b283fd2e475f69e3d70354a05fe851af09e632ac6bee8fc5e4
+    digest: ff5351198210d1ddaac83ffacfaef8a2a9576877628617c1eb66039dc5efd80e
     name: postgres-script-runner
     type: application
     urls:
@@ -3629,7 +3639,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.979435124Z"
+    created: "2026-12-13T21:35:24.334714841Z"
     description: Helm chart for running scripts using postgres-client.
     digest: 3a8f4dab9a0f821ba1060d98c544ffdc77983e4abc1a3f286922522206700624
     name: postgres-script-runner
@@ -3639,7 +3649,7 @@ entries:
     version: 1.0.3
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.97921605Z"
+    created: "2026-12-13T21:35:24.331608514Z"
     description: Helm chart for running scripts using postgres-client.
     digest: 798203c9de4d5ba1ba5f64da4013dbeb0b1e9c407c717a27aeb1317f3b1e58bb
     name: postgres-script-runner
@@ -3649,7 +3659,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: "18"
-    created: "2026-12-13T21:34:21.978970471Z"
+    created: "2026-12-13T21:35:24.327834624Z"
     description: Helm chart for running scripts using postgres-client.
     digest: f7d51380cde6d0e5b81371f603b7ea6243a7bd4f1fd3ef9388ae61d93b1189e0
     name: postgres-script-runner
@@ -3659,7 +3669,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: "16"
-    created: "2026-12-13T21:34:21.978701754Z"
+    created: "2026-12-13T21:35:24.327286848Z"
     description: Helm chart for running scripts using postgres-client.
     digest: e9aba8fca9d51560589ed0bf0636cd0bd30c53ad1ef435ec7dad6b66e360dac0
     name: postgres-script-runner
@@ -3670,9 +3680,9 @@ entries:
   postgresql:
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.983067926Z"
+    created: "2026-12-13T21:35:24.339517103Z"
     description: Helm chart for PostgreSQL.
-    digest: 31ad7e3443079948856bc8bf9fd67f847b4328cc6a8fd5308fb9da3a7bfbd135
+    digest: fc33f3c922819c1fc7ad101ea5d2e79a97772ffcb6995f779ad6107fe57ff44d
     name: postgresql
     type: application
     urls:
@@ -3680,7 +3690,7 @@ entries:
     version: 2.8.0
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.980635997Z"
+    created: "2026-12-13T21:35:24.337101016Z"
     description: Helm chart for PostgreSQL.
     digest: 71ddaa7bc53eb75bed02a6d25a7abfa79d5f40df184f5796f3726a6f91955617
     name: postgresql
@@ -3690,7 +3700,7 @@ entries:
     version: 2.7.12
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.980321512Z"
+    created: "2026-12-13T21:35:24.336768629Z"
     description: Helm chart for PostgreSQL.
     digest: c757d1dd3dd6836b8efd64b649bb922824305b1592a23ed6173fcb33bad6ec58
     name: postgresql
@@ -3700,7 +3710,7 @@ entries:
     version: 2.7.11
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.980004064Z"
+    created: "2026-12-13T21:35:24.336290311Z"
     description: Helm chart for PostgreSQL.
     digest: 0b63fa373db7199c59cd896090f9e969cb7ad9ceee95ef92d551cef6c8588095
     name: postgresql
@@ -3710,7 +3720,7 @@ entries:
     version: 2.7.10
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.982657925Z"
+    created: "2026-12-13T21:35:24.339161199Z"
     description: Helm chart for PostgreSQL.
     digest: c4b5e15c63b01b09ec4c02693e03b84351e535b73de8dfa67c8f001e20d71507
     name: postgresql
@@ -3720,7 +3730,7 @@ entries:
     version: 2.7.9
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.982354732Z"
+    created: "2026-12-13T21:35:24.338832845Z"
     description: Helm chart for PostgreSQL.
     digest: 658d084d322c2b701c6ebb73db22b084a53b453ed6bef19fa5cb2b742347c49f
     name: postgresql
@@ -3730,7 +3740,7 @@ entries:
     version: 2.7.8
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.982045899Z"
+    created: "2026-12-13T21:35:24.338451673Z"
     description: Helm chart for PostgreSQL.
     digest: 0f4c7debabfd2f09a0731b9940925fc0f9e6a4e1e57e12478d3a11a8c353f4e2
     name: postgresql
@@ -3740,7 +3750,7 @@ entries:
     version: 2.7.7
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.981686161Z"
+    created: "2026-12-13T21:35:24.338123677Z"
     description: Helm chart for PostgreSQL.
     digest: 800313783808a5a09605bb0a772c8373b90deeeaaa25957c94cd9ea0758d77c1
     name: postgresql
@@ -3750,7 +3760,7 @@ entries:
     version: 2.7.6
   - apiVersion: v2
     appVersion: 18.7-trixie
-    created: "2026-12-13T21:34:21.981373966Z"
+    created: "2026-12-13T21:35:24.337795212Z"
     description: Helm chart for PostgreSQL.
     digest: b6f009224309fbe5c4d35c8120273dc483809e7252ba0b77e0bf512d451387cf
     name: postgresql
@@ -3760,7 +3770,7 @@ entries:
     version: 2.7.5
   - apiVersion: v2
     appVersion: 19.0-trixie
-    created: "2026-12-13T21:34:21.981030179Z"
+    created: "2026-12-13T21:35:24.337421515Z"
     description: Helm chart for PostgreSQL.
     digest: 819e1a19ce570176828511eef8cf22c482431e27696256a734605914348631d9
     name: postgresql
@@ -3771,9 +3781,9 @@ entries:
   relational-projector:
   - apiVersion: v2
     appVersion: v1.24.26
-    created: "2026-12-13T21:34:21.986723144Z"
+    created: "2026-12-13T21:35:24.342251882Z"
     description: Service that project OpenFTTH events into a relational database
-    digest: 68aeae227c556d64213f7e840300e8aadf5ed9f1926de856c9fc7c2e3f681e8e
+    digest: 15cb571b2242ebb218d3fd2896f192fcdf5acb8f5b154b9b4e92aef14ec1012f
     name: relational-projector
     type: application
     urls:
@@ -3781,7 +3791,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v1.24.25
-    created: "2026-12-13T21:34:21.986482375Z"
+    created: "2026-12-13T21:35:24.342003694Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 9693004b5855191b7a114ae9903b34e7bee1f5f505d921c42afa17e99db75ba4
     name: relational-projector
@@ -3791,7 +3801,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v1.24.25
-    created: "2026-12-13T21:34:21.986218366Z"
+    created: "2026-12-13T21:35:24.341728588Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 30677910925b884f4b3177559927be76dd7dabf0bcf52b3e2151c4e7be73d0dc
     name: relational-projector
@@ -3801,7 +3811,7 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: v1.24.24
-    created: "2026-12-13T21:34:21.985979822Z"
+    created: "2026-12-13T21:35:24.341424742Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 5bd5a558c4004a1c407753f3ff3d507ba2b87701cf0a55175833f981534c72dc
     name: relational-projector
@@ -3811,7 +3821,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v1.24.24
-    created: "2026-12-13T21:34:21.985677519Z"
+    created: "2026-12-13T21:35:24.341193083Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 1c39e9d4209ec2c2085db863b945620aa8c0d4442761580e2e60a244254f83af
     name: relational-projector
@@ -3821,7 +3831,7 @@ entries:
     version: 1.3.38
   - apiVersion: v2
     appVersion: v1.24.22
-    created: "2026-12-13T21:34:21.985428134Z"
+    created: "2026-12-13T21:35:24.340965951Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 0824bd44bd992b42356349cc57d74c10a3926d84dd00dacfa5e7d6299b64770d
     name: relational-projector
@@ -3831,7 +3841,7 @@ entries:
     version: 1.3.36
   - apiVersion: v2
     appVersion: v1.24.21
-    created: "2026-12-13T21:34:21.98502935Z"
+    created: "2026-12-13T21:35:24.340738161Z"
     description: Service that project OpenFTTH events into a relational database
     digest: fd729ef6acf4101dcf669b728e9e4f2436ffd56c5200b1a57de14b2a2255c633
     name: relational-projector
@@ -3841,7 +3851,7 @@ entries:
     version: 1.3.35
   - apiVersion: v2
     appVersion: v1.24.20
-    created: "2026-12-13T21:34:21.984666978Z"
+    created: "2026-12-13T21:35:24.340475898Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 03c0ede5546411d9c399bab56ed8f88890655b79af35283b0d6b9fba9ed64f7f
     name: relational-projector
@@ -3851,7 +3861,7 @@ entries:
     version: 1.3.34
   - apiVersion: v2
     appVersion: v1.24.19
-    created: "2026-12-13T21:34:21.984339933Z"
+    created: "2026-12-13T21:35:24.3402441Z"
     description: Service that project OpenFTTH events into a relational database
     digest: be158da43760144e4bba47d149bf58e69e17f5f7c2f916c534cb0e5f4ff59803
     name: relational-projector
@@ -3861,7 +3871,7 @@ entries:
     version: 1.3.33
   - apiVersion: v2
     appVersion: v1.24.18
-    created: "2026-12-13T21:34:21.98370439Z"
+    created: "2026-12-13T21:35:24.340016202Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 16a2f7daad2854927a793a3ea6459813074e9bbcaeed47932e358a89d43d192d
     name: relational-projector
@@ -3871,7 +3881,7 @@ entries:
     version: 1.3.32
   - apiVersion: v2
     appVersion: v1.24.18
-    created: "2026-12-13T21:34:21.983429414Z"
+    created: "2026-12-13T21:35:24.339775787Z"
     description: Service that project OpenFTTH events into a relational database
     digest: 0f488fc881cf5f32218d036e35c364b450728476d1ac1cd7731d96e06b3ec402
     name: relational-projector
@@ -3882,9 +3892,9 @@ entries:
   route-network-search-indexer:
   - apiVersion: v2
     appVersion: v5.0.22
-    created: "2026-12-13T21:34:21.989242634Z"
+    created: "2026-12-13T21:35:24.346796695Z"
     description: A Helm chart for Route network search indexer
-    digest: 782cfd32185baaa23dd8071a839f4f2ce3f1fd45eee519c6aa11951b3d9fda87
+    digest: c8b968693c0fa00714f68df8bea8d0e241e78920ebd0a175edb1bf326a2832a5
     name: route-network-search-indexer
     type: application
     urls:
@@ -3892,7 +3902,7 @@ entries:
     version: 2.5.1
   - apiVersion: v2
     appVersion: v5.0.21
-    created: "2026-12-13T21:34:21.98900695Z"
+    created: "2026-12-13T21:35:24.346546216Z"
     description: A Helm chart for Route network search indexer
     digest: b289ea59570e67ffbb126b5694c82377b924662571e076aa266502c5ba6553c6
     name: route-network-search-indexer
@@ -3902,7 +3912,7 @@ entries:
     version: 2.5.0
   - apiVersion: v2
     appVersion: v5.0.21
-    created: "2026-12-13T21:34:21.988711435Z"
+    created: "2026-12-13T21:35:24.346286463Z"
     description: A Helm chart for Route network search indexer
     digest: 48ae6773d7a016f91946ac49ff9bb53281d150efa66c3a0c168b630b6f4bf999
     name: route-network-search-indexer
@@ -3912,7 +3922,7 @@ entries:
     version: 2.4.7
   - apiVersion: v2
     appVersion: v5.0.20
-    created: "2026-12-13T21:34:21.988501878Z"
+    created: "2026-12-13T21:35:24.34604378Z"
     description: A Helm chart for Route network search indexer
     digest: b071d3d88426d43d4bb2dd345c3600f6f633d088c7848d0a02a9317c5a905dc2
     name: route-network-search-indexer
@@ -3922,7 +3932,7 @@ entries:
     version: 2.4.6
   - apiVersion: v2
     appVersion: v5.0.18
-    created: "2026-12-13T21:34:21.988278996Z"
+    created: "2026-12-13T21:35:24.345602898Z"
     description: A Helm chart for Route network search indexer
     digest: aa66b2b3842949b43cb4bbf904348a45f7a2c75db342aaa333c0719419f06e8a
     name: route-network-search-indexer
@@ -3932,7 +3942,7 @@ entries:
     version: 2.4.4
   - apiVersion: v2
     appVersion: v5.0.17
-    created: "2026-12-13T21:34:21.988061686Z"
+    created: "2026-12-13T21:35:24.345275189Z"
     description: A Helm chart for Route network search indexer
     digest: d4f610553ae2a529cd2560da8f8dbdf0953860a09477b8377d354dfaf1fe1911
     name: route-network-search-indexer
@@ -3942,7 +3952,7 @@ entries:
     version: 2.4.3
   - apiVersion: v2
     appVersion: v5.0.16
-    created: "2026-12-13T21:34:21.987842874Z"
+    created: "2026-12-13T21:35:24.344944504Z"
     description: A Helm chart for Route network search indexer
     digest: 6bc712dc73cb9093fb7311b1fbbae6036a21326ad21bcc53c5cd177c446bac2d
     name: route-network-search-indexer
@@ -3952,7 +3962,7 @@ entries:
     version: 2.4.2
   - apiVersion: v2
     appVersion: v5.0.15
-    created: "2026-12-13T21:34:21.987606832Z"
+    created: "2026-12-13T21:35:24.343670312Z"
     description: A Helm chart for Route network search indexer
     digest: 9b9f85a6a6e754bee4a0720f6e9606ddf68c6b14706f27a0e785c63b3436e739
     name: route-network-search-indexer
@@ -3962,7 +3972,7 @@ entries:
     version: 2.4.1
   - apiVersion: v2
     appVersion: v5.0.14
-    created: "2026-12-13T21:34:21.987396759Z"
+    created: "2026-12-13T21:35:24.343041613Z"
     description: A Helm chart for Route network search indexer
     digest: d7dc5715bce9e452fda543dffe5342e1937840cf79fdb40bacf0b7e152f118ca
     name: route-network-search-indexer
@@ -3972,7 +3982,7 @@ entries:
     version: 2.4.0
   - apiVersion: v2
     appVersion: v5.0.14
-    created: "2026-12-13T21:34:21.987184402Z"
+    created: "2026-12-13T21:35:24.342709081Z"
     description: A Helm chart for Route network search indexer
     digest: dec9b0bcb07d56a50d8cb528e190e718c85c1e2d395424317e5721e871c822ca
     name: route-network-search-indexer
@@ -3982,7 +3992,7 @@ entries:
     version: 2.3.18
   - apiVersion: v2
     appVersion: v5.0.14
-    created: "2026-12-13T21:34:21.986958514Z"
+    created: "2026-12-13T21:35:24.342462851Z"
     description: A Helm chart for Route network search indexer
     digest: ce8281112c10fe6cbf3efb460e7f3ce457343c3b439b24f49adcdd6d6e93b1ae
     name: route-network-search-indexer
@@ -3993,9 +4003,9 @@ entries:
   route-network-validator:
   - apiVersion: v2
     appVersion: v6.0.22
-    created: "2026-12-13T21:34:21.992300688Z"
+    created: "2026-12-13T21:35:24.349703445Z"
     description: A Helm chart for route network validator
-    digest: 423070b96cfc8c6b26f9f3c667e9d2f0cd847f04538eac219ca6783a7387418d
+    digest: e6708bc78d37ad7adeaa11b82a7869dbded5dac1c754272b7705ff781fd63854
     name: route-network-validator
     type: application
     urls:
@@ -4003,7 +4013,7 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: v6.0.21
-    created: "2026-12-13T21:34:21.99169861Z"
+    created: "2026-12-13T21:35:24.349425433Z"
     description: A Helm chart for route network validator
     digest: b47f7e44f37affb1d6cbc7f96b56e33128614a547e0889feac723f1518fc8686
     name: route-network-validator
@@ -4013,7 +4023,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: v6.0.21
-    created: "2026-12-13T21:34:21.991454045Z"
+    created: "2026-12-13T21:35:24.349191491Z"
     description: A Helm chart for route network validator
     digest: 2e9cc44fe6d0303cfe8ed7a998d30c2b771ba49bf42ae55d29d019ad13a07409
     name: route-network-validator
@@ -4023,7 +4033,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v6.0.20
-    created: "2026-12-13T21:34:21.991220209Z"
+    created: "2026-12-13T21:35:24.348920686Z"
     description: A Helm chart for route network validator
     digest: f3f75c725833297809c2e7f1bac3fb52800fc062b95c51d1f1df85f34ee42aaa
     name: route-network-validator
@@ -4033,7 +4043,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v6.0.20
-    created: "2026-12-13T21:34:21.990912553Z"
+    created: "2026-12-13T21:35:24.348667186Z"
     description: A Helm chart for route network validator
     digest: 50df634bc2cd02be4cd5c2ca1bdc458b31c0ac0f2457b5ecdf71daeebcdfc995
     name: route-network-validator
@@ -4043,7 +4053,7 @@ entries:
     version: 1.2.26
   - apiVersion: v2
     appVersion: v6.0.18
-    created: "2026-12-13T21:34:21.990659411Z"
+    created: "2026-12-13T21:35:24.348327025Z"
     description: A Helm chart for route network validator
     digest: e5de9324110a9ab95c64d8e611a307117e2870cf42da9238b6ab636bea6868ca
     name: route-network-validator
@@ -4053,7 +4063,7 @@ entries:
     version: 1.2.24
   - apiVersion: v2
     appVersion: v6.0.17
-    created: "2026-12-13T21:34:21.990431601Z"
+    created: "2026-12-13T21:35:24.348100377Z"
     description: A Helm chart for route network validator
     digest: 01d34dde48083dcdafdfc74dbd2ba6d5d9a8d1361bee1d0267c263253271d1f1
     name: route-network-validator
@@ -4063,7 +4073,7 @@ entries:
     version: 1.2.23
   - apiVersion: v2
     appVersion: v6.0.16
-    created: "2026-12-13T21:34:21.990202227Z"
+    created: "2026-12-13T21:35:24.347862814Z"
     description: A Helm chart for route network validator
     digest: ed255036f61f9ab9afc828fe62932b760d5f50ea36482685f481fee4fcf70af1
     name: route-network-validator
@@ -4073,7 +4083,7 @@ entries:
     version: 1.2.22
   - apiVersion: v2
     appVersion: v6.0.15
-    created: "2026-12-13T21:34:21.98997071Z"
+    created: "2026-12-13T21:35:24.34754106Z"
     description: A Helm chart for route network validator
     digest: ec99a294fb843263b0c45a411fba8cb38667f9c41057b81ea3654c06dd2b8274
     name: route-network-validator
@@ -4083,7 +4093,7 @@ entries:
     version: 1.2.21
   - apiVersion: v2
     appVersion: v6.0.14
-    created: "2026-12-13T21:34:21.98970398Z"
+    created: "2026-12-13T21:35:24.347260258Z"
     description: A Helm chart for route network validator
     digest: 4efe7a2ba5bf74fd1cf1d72be2647b526aa761b5adec15b0d3f8ce35e8e193c5
     name: route-network-validator
@@ -4093,7 +4103,7 @@ entries:
     version: 1.2.20
   - apiVersion: v2
     appVersion: v6.0.14
-    created: "2026-12-13T21:34:21.98947029Z"
+    created: "2026-12-13T21:35:24.347030173Z"
     description: A Helm chart for route network validator
     digest: b129756acb0769109e8997e148c9839aec025e60b315c92b64d2952db0dfe0d2
     name: route-network-validator
@@ -4104,9 +4114,9 @@ entries:
   sqlite-web:
   - apiVersion: v2
     appVersion: 8.2.0
-    created: "2026-12-13T21:34:21.995376635Z"
+    created: "2026-12-13T21:35:24.353133697Z"
     description: sqlite-web
-    digest: 4ab6fe7daee8813addc0d017415b7f95bfbdbbfed966c77af313d1a50d539107
+    digest: ad2a6c34f384e4848601d9ad7f9bbef2d33dcebc84288dc4ec85e1c9e541a23b
     name: sqlite-web
     type: application
     urls:
@@ -4114,7 +4124,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: 8.2.0
-    created: "2026-12-13T21:34:21.995003109Z"
+    created: "2026-12-13T21:35:24.352750532Z"
     description: sqlite-web
     digest: 6a749e713c128a3570b1bbdda0c4038274e40a61dde7c7ce1226ff33f979e0f5
     name: sqlite-web
@@ -4124,7 +4134,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: 8.2.0
-    created: "2026-12-13T21:34:21.994711547Z"
+    created: "2026-12-13T21:35:24.352376528Z"
     description: sqlite-web
     digest: 1620691fe24aff575ada46e833dbb75e1e201e8494123737a0bee42805d3257d
     name: sqlite-web
@@ -4134,7 +4144,7 @@ entries:
     version: 1.3.5
   - apiVersion: v2
     appVersion: 8.2.0
-    created: "2026-12-13T21:34:21.994456268Z"
+    created: "2026-12-13T21:35:24.352042573Z"
     description: sqlite-web
     digest: 8e534ba5a247578b16a04e05e2da6295021cd1e091cb6d8070ec4d8c36e42062
     name: sqlite-web
@@ -4144,7 +4154,7 @@ entries:
     version: 1.3.4
   - apiVersion: v2
     appVersion: 7.2.0
-    created: "2026-12-13T21:34:21.994116574Z"
+    created: "2026-12-13T21:35:24.35170499Z"
     description: sqlite-web
     digest: d65690e449e43894b0d9d0eb7e3d7d144bef00ea152140bff33be080c6844d20
     name: sqlite-web
@@ -4154,7 +4164,7 @@ entries:
     version: 1.3.3
   - apiVersion: v2
     appVersion: 7.2.0
-    created: "2026-12-13T21:34:21.993818551Z"
+    created: "2026-12-13T21:35:24.35131969Z"
     description: sqlite-web
     digest: afa33f1eb0a01a42d238ef24a11b03a28b04dbd5b2396a516000e4744ed9e613
     name: sqlite-web
@@ -4164,7 +4174,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: 7.2.0
-    created: "2026-12-13T21:34:21.993471358Z"
+    created: "2026-12-13T21:35:24.350996128Z"
     description: sqlite-web
     digest: ded3252d167026025ecb4482efc011ba5823234b7cfa084b12c412e04f31c302
     name: sqlite-web
@@ -4174,7 +4184,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: 6.4.0
-    created: "2026-12-13T21:34:21.993205582Z"
+    created: "2026-12-13T21:35:24.350656535Z"
     description: sqlite-web
     digest: d8f9b5ab4a474e6ab2f5c786832b96c36ddb91668730219e2fd1c095e0bd78c1
     name: sqlite-web
@@ -4184,7 +4194,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 6.4.0
-    created: "2026-12-13T21:34:21.992896083Z"
+    created: "2026-12-13T21:35:24.350319183Z"
     description: sqlite-web
     digest: d7b9fc3ef7a83b9ea93abc862048c128416c2a381a1c3b6fc4f9872be50032a4
     name: sqlite-web
@@ -4194,7 +4204,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 6.4.0
-    created: "2026-12-13T21:34:21.99258668Z"
+    created: "2026-12-13T21:35:24.349999576Z"
     description: sqlite-web
     digest: 7ffddefb7368ca34093af18502f36c1226b674810cc1ed3c7b93cd7e8cb069fc
     name: sqlite-web
@@ -4205,7 +4215,7 @@ entries:
   tegola:
   - apiVersion: v2
     appVersion: 0.13.0
-    created: "2026-12-13T21:34:21.995720989Z"
+    created: "2026-12-13T21:35:24.353439479Z"
     description: A Helm chart for tegola
     digest: c344a428603f02e09de62e816ff7f583fd40d8c3faec2731fc1df751146212ba
     name: tegola
@@ -4216,9 +4226,9 @@ entries:
   tile-data-extract:
   - apiVersion: v2
     appVersion: v0.11.1
-    created: "2026-12-13T21:34:21.998774007Z"
+    created: "2026-12-13T21:35:24.357926154Z"
     description: A helm chart for open ftth tile data extract
-    digest: a0b5f0696a7cf083ec854e08ce0687a2006538a5dddefe5c71bdd0afabf6ef73
+    digest: 45db1d87e969731646e5a89f904b85f8c1ee92e0de7bac2b10e81e088510a29d
     name: tile-data-extract
     type: application
     urls:
@@ -4226,7 +4236,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-13T21:34:21.998523312Z"
+    created: "2026-12-13T21:35:24.357626839Z"
     description: A helm chart for open ftth tile data extract
     digest: ac57801231787e3b92c6a8b78c6f830a5a0b30958d4805cdce00400f88337d08
     name: tile-data-extract
@@ -4236,7 +4246,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-12-13T21:34:21.998297763Z"
+    created: "2026-12-13T21:35:24.357287582Z"
     description: A helm chart for open ftth tile data extract
     digest: 6a20cbe16bc7c8d68d87c346b45beafd432d23a546d5c330ee2d2c3ce3bf2df2
     name: tile-data-extract
@@ -4246,7 +4256,7 @@ entries:
     version: 1.1.41
   - apiVersion: v2
     appVersion: v0.10.9
-    created: "2026-12-13T21:34:21.998076339Z"
+    created: "2026-12-13T21:35:24.356993446Z"
     description: A helm chart for open ftth tile data extract
     digest: 9da3cbb20a7f45c97efa5f0d4b108e60d254dd67ff08922eb1de4f3a837a242e
     name: tile-data-extract
@@ -4256,7 +4266,7 @@ entries:
     version: 1.1.40
   - apiVersion: v2
     appVersion: v0.10.8
-    created: "2026-12-13T21:34:21.997819572Z"
+    created: "2026-12-13T21:35:24.35666726Z"
     description: A helm chart for open ftth tile data extract
     digest: 5cc68788d0bb7f8d12b815628d26410a3f9a4b48ad43e12967492870a5b96a83
     name: tile-data-extract
@@ -4266,7 +4276,7 @@ entries:
     version: 1.1.39
   - apiVersion: v2
     appVersion: v0.10.6
-    created: "2026-12-13T21:34:21.99754597Z"
+    created: "2026-12-13T21:35:24.356359529Z"
     description: A helm chart for open ftth tile data extract
     digest: d58202d1681e4b731cdee2c4093428b9384e7c1823e628229b4b260c3c99ba96
     name: tile-data-extract
@@ -4276,7 +4286,7 @@ entries:
     version: 1.1.37
   - apiVersion: v2
     appVersion: v0.10.5
-    created: "2026-12-13T21:34:21.997273097Z"
+    created: "2026-12-13T21:35:24.35592273Z"
     description: A helm chart for open ftth tile data extract
     digest: f6a10561669e7572bdbf4f708464f9347f5748b9202f1fd0f2bd5defa7a88adc
     name: tile-data-extract
@@ -4286,7 +4296,7 @@ entries:
     version: 1.1.36
   - apiVersion: v2
     appVersion: v0.10.4
-    created: "2026-12-13T21:34:21.99702642Z"
+    created: "2026-12-13T21:35:24.355469792Z"
     description: A helm chart for open ftth tile data extract
     digest: f936aaa68cadb223a458b914910e60629d583f7655e569b8feb839028908ba6b
     name: tile-data-extract
@@ -4296,7 +4306,7 @@ entries:
     version: 1.1.35
   - apiVersion: v2
     appVersion: v0.10.3
-    created: "2026-12-13T21:34:21.996778815Z"
+    created: "2026-12-13T21:35:24.355009577Z"
     description: A helm chart for open ftth tile data extract
     digest: 3a59cf36096caa3ed36834c6127ed1008d8dd980d11c75844da60a940a7d332b
     name: tile-data-extract
@@ -4306,7 +4316,7 @@ entries:
     version: 1.1.34
   - apiVersion: v2
     appVersion: v0.10.2
-    created: "2026-12-13T21:34:21.996489934Z"
+    created: "2026-12-13T21:35:24.354219902Z"
     description: A helm chart for open ftth tile data extract
     digest: 53266d7ba2da7a6f951bf4ed91e3396d550129a146c85142e6343c6f3d4a1870
     name: tile-data-extract
@@ -4316,7 +4326,7 @@ entries:
     version: 1.1.33
   - apiVersion: v2
     appVersion: v0.10.2
-    created: "2026-12-13T21:34:21.996146125Z"
+    created: "2026-12-13T21:35:24.353826989Z"
     description: A helm chart for open ftth tile data extract
     digest: 18ded6f65a789624d8b81c580822b9e303fcf08dc5b1938d707a4f1e189ba52c
     name: tile-data-extract
@@ -4327,7 +4337,7 @@ entries:
   tippecanoe:
   - apiVersion: v2
     appVersion: 1.36.0
-    created: "2026-12-13T21:34:21.999917903Z"
+    created: "2026-12-13T21:35:24.359229662Z"
     description: A Helm chart for Tippecanoe
     digest: 164fb3d11359651ce4d6ef7ea21d8b6c14f747cb96174fe0647db5e2a479c0cd
     name: tippecanoe
@@ -4337,7 +4347,7 @@ entries:
     version: 2.1.0
   - apiVersion: v2
     appVersion: 1.36.0
-    created: "2026-12-13T21:34:21.999668497Z"
+    created: "2026-12-13T21:35:24.358932204Z"
     description: A Helm chart for Tippecanoe
     digest: 6c55b6de60114b62f8326cd21b662cb547920acab5227a2bb72b9e2f33f13732
     name: tippecanoe
@@ -4347,7 +4357,7 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: 1.36.0
-    created: "2026-12-13T21:34:21.99944262Z"
+    created: "2026-12-13T21:35:24.358690092Z"
     description: A Helm chart for Tippecanoe
     digest: 057fb898ce5e46da602b2b67fdd7cfadc26a52959a69509610956d97f4834b4f
     name: tippecanoe
@@ -4357,7 +4367,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.36.0
-    created: "2026-12-13T21:34:21.999238608Z"
+    created: "2026-12-13T21:35:24.358436687Z"
     description: A Helm chart for Tippecanoe
     digest: d646e1349e94bf32268585e3ac19069d910e71beaf7f716c935f4faf9078ed33
     name: tippecanoe
@@ -4367,7 +4377,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.36.0
-    created: "2026-12-13T21:34:21.999028864Z"
+    created: "2026-12-13T21:35:24.358158623Z"
     description: A Helm chart for Tippecanoe
     digest: b259857e6e5e66bd5201522126f10430c7f8246f84e142bdbad5023c1590e881
     name: tippecanoe
@@ -4378,9 +4388,9 @@ entries:
   topology-job-operator:
   - apiVersion: v2
     appVersion: v0.20.8
-    created: "2026-12-13T21:34:22.004703161Z"
+    created: "2026-12-13T21:35:24.363586873Z"
     description: Helm chart for topology job operator
-    digest: ac85d07e20c5c276c1317fe02e248c2259e19a5ad972e8d3e41c227defbd98aa
+    digest: 8d10dae235ec8811bbe8cea6fc333c13f476468f2897610948b27401d615013d
     name: topology-job-operator
     type: application
     urls:
@@ -4388,7 +4398,7 @@ entries:
     version: 1.7.1
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-13T21:34:22.004078643Z"
+    created: "2026-12-13T21:35:24.363232579Z"
     description: Helm chart for topology job operator
     digest: f3628f8fbd0027a2e0da32a9a630b721a2edb8ee257ab25456707ea360d1d48b
     name: topology-job-operator
@@ -4398,7 +4408,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: v0.20.7
-    created: "2026-12-13T21:34:22.003528664Z"
+    created: "2026-12-13T21:35:24.362848209Z"
     description: Helm chart for topology job operator
     digest: ed6cbab78f9047bd38cd4d5695717de08f3c7258cd0f194035cc3f0862905246
     name: topology-job-operator
@@ -4408,7 +4418,7 @@ entries:
     version: 1.6.1
   - apiVersion: v2
     appVersion: v0.20.6
-    created: "2026-12-13T21:34:22.003014586Z"
+    created: "2026-12-13T21:35:24.362411974Z"
     description: Helm chart for topology job operator
     digest: 9db8547eeacd82adc9bf7046e5cc251b4f3e49244aa615107e246553eb1ee080
     name: topology-job-operator
@@ -4418,7 +4428,7 @@ entries:
     version: 1.6.0
   - apiVersion: v2
     appVersion: v0.20.6
-    created: "2026-12-13T21:34:22.002486969Z"
+    created: "2026-12-13T21:35:24.362036535Z"
     description: Helm chart for topology job operator
     digest: c25c05650d01ecd577a9824859ebe5d63bd12404464d796bb8c13cbdf85b11ed
     name: topology-job-operator
@@ -4428,7 +4438,7 @@ entries:
     version: 1.5.6
   - apiVersion: v2
     appVersion: v0.20.4
-    created: "2026-12-13T21:34:22.001851508Z"
+    created: "2026-12-13T21:35:24.361651253Z"
     description: Helm chart for topology job operator
     digest: 8afb4d2f0289d7c1c7aa37a0a0c4c1b38102a9e2f16cac3a06748e110ba585f3
     name: topology-job-operator
@@ -4438,7 +4448,7 @@ entries:
     version: 1.5.4
   - apiVersion: v2
     appVersion: v0.20.3
-    created: "2026-12-13T21:34:22.001503836Z"
+    created: "2026-12-13T21:35:24.361291332Z"
     description: Helm chart for topology job operator
     digest: ea4418d767f9864623f357a570bc9b0e40ce8dcc06c9f8924f9030dbe4386ae1
     name: topology-job-operator
@@ -4448,7 +4458,7 @@ entries:
     version: 1.5.3
   - apiVersion: v2
     appVersion: v0.20.2
-    created: "2026-12-13T21:34:22.001187498Z"
+    created: "2026-12-13T21:35:24.360942221Z"
     description: Helm chart for topology job operator
     digest: 91942a9408bca76ee406176d204c7af7e5a8e3f7aefb146a1d659124fb6703cc
     name: topology-job-operator
@@ -4458,7 +4468,7 @@ entries:
     version: 1.5.2
   - apiVersion: v2
     appVersion: v0.20.1
-    created: "2026-12-13T21:34:22.000875501Z"
+    created: "2026-12-13T21:35:24.360556434Z"
     description: Helm chart for topology job operator
     digest: 2568aff5e57c8324fee1547fed2aae6bdf5ecb923973a6f83b78892ed4530954
     name: topology-job-operator
@@ -4468,7 +4478,7 @@ entries:
     version: 1.5.1
   - apiVersion: v2
     appVersion: v0.20.0
-    created: "2026-12-13T21:34:22.000541921Z"
+    created: "2026-12-13T21:35:24.360167839Z"
     description: Helm chart for topology job operator
     digest: edb1efe12452ddf2a542da7d6f65cf2830c148054e35f3f672e1e2bf9e6a9e02
     name: topology-job-operator
@@ -4478,7 +4488,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: v0.20.0
-    created: "2026-12-13T21:34:22.000229181Z"
+    created: "2026-12-13T21:35:24.359772806Z"
     description: Helm chart for topology job operator
     digest: 59896bab7f0e002bddcb740bc0be73b27ab140401ca87c4f3cd57badf93ac1d1
     name: topology-job-operator
@@ -4489,9 +4499,9 @@ entries:
   typesense:
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.008677194Z"
+    created: "2026-12-13T21:35:24.368036154Z"
     description: A Helm chart for Typesense
-    digest: 4ec0b3e2261fa2a29fa0c251071529d01f8c55d870f651cdc90bdd9248047535
+    digest: 2fccc685dd19cea7fb3d6cd77415bfb5fb3a7243dad52e6be75e102f4a3eb954
     name: typesense
     type: application
     urls:
@@ -4499,7 +4509,7 @@ entries:
     version: 1.5.0
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.008259373Z"
+    created: "2026-12-13T21:35:24.367641528Z"
     description: A Helm chart for Typesense
     digest: 6368165202252fcbb22f39dbe6c1be9faee89812c531f91b3338dcdf1aeacde8
     name: typesense
@@ -4509,7 +4519,7 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.007876669Z"
+    created: "2026-12-13T21:35:24.36719363Z"
     description: A Helm chart for Typesense
     digest: 92677c6cd19f4dce1ce3f3fbb696fe1ef9d1dafae3076156f49925d79eab6cf1
     name: typesense
@@ -4519,7 +4529,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.007456774Z"
+    created: "2026-12-13T21:35:24.366830696Z"
     description: A Helm chart for Typesense
     digest: 7886253da21fadc87581251f90555ed19a7c2eae26e8aeaba9268e9f2bfa0fcf
     name: typesense
@@ -4529,7 +4539,7 @@ entries:
     version: 1.3.6
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.007075502Z"
+    created: "2026-12-13T21:35:24.366387981Z"
     description: A Helm chart for Typesense
     digest: d6eeb46610b42885366eccfd6c91d3a5809c60f632bc98f32783af5ff9cfbb2b
     name: typesense
@@ -4539,7 +4549,7 @@ entries:
     version: 1.3.5
   - apiVersion: v2
     appVersion: 961a069
-    created: "2026-12-13T21:34:22.006636403Z"
+    created: "2026-12-13T21:35:24.365752905Z"
     description: A Helm chart for Typesense
     digest: bd02cd52c36a2afe6c6348e7dd352ff48d3b2002036c9f5ade0ca5b8e13c1994
     name: typesense
@@ -4549,7 +4559,7 @@ entries:
     version: 1.3.4
   - apiVersion: v2
     appVersion: "29.1"
-    created: "2026-12-13T21:34:22.006264662Z"
+    created: "2026-12-13T21:35:24.365164891Z"
     description: A Helm chart for Typesense
     digest: 0ec59cab50b528e9accf5c0b89fcfc1a60115bc2e54a1019e3b5c350fc376c32
     name: typesense
@@ -4559,7 +4569,7 @@ entries:
     version: 1.3.3
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.00587815Z"
+    created: "2026-12-13T21:35:24.364412069Z"
     description: A Helm chart for Typesense
     digest: adc27e47b5f8c7be11e61755ccc4c73c9ed0a7346a5f0d66d8f901c0a2dc18c2
     name: typesense
@@ -4569,7 +4579,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.005467393Z"
+    created: "2026-12-13T21:35:24.364052916Z"
     description: A Helm chart for Typesense
     digest: 5230f523e218e9e013a360578be7290ab2e3db7017d4870a78f5e684caf7aeae
     name: typesense
@@ -4579,7 +4589,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: "30.2"
-    created: "2026-12-13T21:34:22.005107163Z"
+    created: "2026-12-13T21:35:24.363832075Z"
     description: A Helm chart for Typesense
     digest: 28e1e124349e31749fb2a838754574f6ae95aba0f9f02dca323abcae559d84be
     name: typesense
@@ -4590,9 +4600,9 @@ entries:
   user-edit-history:
   - apiVersion: v2
     appVersion: v0.5.16
-    created: "2026-12-13T21:34:22.012580492Z"
+    created: "2026-12-13T21:35:24.375084188Z"
     description: Helm chart for address user edit history
-    digest: 689bf15dd93be1f859c211cdb3fbf5129aa339a6810dfe542716b435d32f6636
+    digest: b120c8bd1a7cad1d6ebcc7dc41eb3c394981023d47b517e84f76611a2269f30e
     name: user-edit-history
     type: application
     urls:
@@ -4600,7 +4610,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: v0.5.15
-    created: "2026-12-13T21:34:22.012218643Z"
+    created: "2026-12-13T21:35:24.374741808Z"
     description: Helm chart for address user edit history
     digest: 0131d1dc11fd32db2cffac1cca1dd357151a3e8464b04cc6ebdae5957ce52f3e
     name: user-edit-history
@@ -4610,7 +4620,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: v0.5.15
-    created: "2026-12-13T21:34:22.01185887Z"
+    created: "2026-12-13T21:35:24.37437395Z"
     description: Helm chart for address user edit history
     digest: 295930788822261bfa3efea9b5302a6564a15f4fca58ac674d31297c2d09336e
     name: user-edit-history
@@ -4620,7 +4630,7 @@ entries:
     version: 1.2.7
   - apiVersion: v2
     appVersion: v0.5.14
-    created: "2026-12-13T21:34:22.011488655Z"
+    created: "2026-12-13T21:35:24.374025801Z"
     description: Helm chart for address user edit history
     digest: e727e4a2ef4e9b9e92872d969d637da33f7b64cd417ede487f1c574bff2162ed
     name: user-edit-history
@@ -4630,7 +4640,7 @@ entries:
     version: 1.2.6
   - apiVersion: v2
     appVersion: v0.5.12
-    created: "2026-12-13T21:34:22.011119138Z"
+    created: "2026-12-13T21:35:24.373680051Z"
     description: Helm chart for address user edit history
     digest: d11cfb4204ed3529bd4a15cee51b98d99c9b01bfb82582e8ec3821ed0d99e118
     name: user-edit-history
@@ -4640,7 +4650,7 @@ entries:
     version: 1.2.4
   - apiVersion: v2
     appVersion: v0.5.11
-    created: "2026-12-13T21:34:22.010773182Z"
+    created: "2026-12-13T21:35:24.373307368Z"
     description: Helm chart for address user edit history
     digest: 4b02ac7b9f2c8e5e23eca66a971c4176d14f191322d0e2861eded3e528c04860
     name: user-edit-history
@@ -4650,7 +4660,7 @@ entries:
     version: 1.2.3
   - apiVersion: v2
     appVersion: v0.5.10
-    created: "2026-12-13T21:34:22.010418357Z"
+    created: "2026-12-13T21:35:24.372913535Z"
     description: Helm chart for address user edit history
     digest: 8b7646a5ea899aa8cae500091d459a6f412ab8268cceef426ab1f9ad79866b3f
     name: user-edit-history
@@ -4660,7 +4670,7 @@ entries:
     version: 1.2.2
   - apiVersion: v2
     appVersion: v0.5.9
-    created: "2026-12-13T21:34:22.010074543Z"
+    created: "2026-12-13T21:35:24.369429032Z"
     description: Helm chart for address user edit history
     digest: 91347fb65bc5388ada7ec4f5c7ceb9bee2e9c98975c0921da8ecc9b3fa6c0a59
     name: user-edit-history
@@ -4670,7 +4680,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: 0.5.8
-    created: "2026-12-13T21:34:22.009709873Z"
+    created: "2026-12-13T21:35:24.369078256Z"
     description: Helm chart for address user edit history
     digest: 7d190028d1f3a0597c731b7a5fef63a886ccd2c4c76f930051683dcf3c592070
     name: user-edit-history
@@ -4680,7 +4690,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 0.5.8
-    created: "2026-12-13T21:34:22.009373999Z"
+    created: "2026-12-13T21:35:24.368733253Z"
     description: Helm chart for address user edit history
     digest: bd74840f4ca70cc253e6aacc9fb1200212ca26ddb54f8856ac90ea61dae269a0
     name: user-edit-history
@@ -4690,7 +4700,7 @@ entries:
     version: 1.1.23
   - apiVersion: v2
     appVersion: 0.5.8
-    created: "2026-12-13T21:34:22.00903026Z"
+    created: "2026-12-13T21:35:24.368366695Z"
     description: Helm chart for address user edit history
     digest: 5eb9944c073d302f7dfddcf272bc4bd2670d16929641afa1b3007e861de7d9ff
     name: user-edit-history
@@ -4698,4 +4708,4 @@ entries:
     urls:
     - https://daxgrid.github.io/charts/user-edit-history-1.1.22.tgz
     version: 1.1.22
-generated: "2026-12-13T21:34:21.810874867Z"
+generated: "2026-12-13T21:35:24.076554468Z"
